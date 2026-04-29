@@ -72,31 +72,31 @@ Check transient operation
 | | | |<a href='results/tran_Lay_etc_notemp.html'>Lay_etc_notemp</a>|<span style='color:red'>**2.788**</span> | <span style='color:orange'>**3.552**</span> | 4.648 | |
 | | | |<a href='results/tran_Lay_mc.html'>Lay_3std</a>|<span style='color:red'>**2.616**</span> | <span style='color:orange'>**3.517**</span> | 4.418 | |
 |**Temperature error (calibrated @ 25C)**|**t\_err\_max** || **Spec**  | **-10.00** | **0.00** | **10.00** | **C** |
-| | | |<a href='results/tran_Sch_typical.html'>Sch_typ</a>| | 0.14 |  | |
-| | | |<a href='results/tran_Sch_etc_notemp.html'>Sch_etc_notemp</a>|-1.83 | 0.08 | 3.61 | |
-| | | |<a href='results/tran_Sch_mc.html'>Sch_3std</a>|<span style='color:red'>**-10.33**</span> | 5.08 | <span style='color:red'>**20.50**</span> | |
-| | | |<a href='results/tran_Lay_typical.html'>Lay_typ</a>| | 0.17 |  | |
-| | | |<a href='results/tran_Lay_etc_notemp.html'>Lay_etc_notemp</a>|-1.84 | 0.03 | 2.08 | |
-| | | |<a href='results/tran_Lay_mc.html'>Lay_3std</a>|-9.18 | 3.39 | <span style='color:red'>**15.96**</span> | |
+| | | |<a href='results/tran_Sch_typical.html'>Sch_typ</a>| | 0.00 |  | |
+| | | |<a href='results/tran_Sch_etc_notemp.html'>Sch_etc_notemp</a>|-2.03 | 1.22 | 6.57 | |
+| | | |<a href='results/tran_Sch_mc.html'>Sch_3std</a>|-9.76 | 7.40 | <span style='color:red'>**24.56**</span> | |
+| | | |<a href='results/tran_Lay_typical.html'>Lay_typ</a>| | 0.00 |  | |
+| | | |<a href='results/tran_Lay_etc_notemp.html'>Lay_etc_notemp</a>|-2.03 | 0.35 | 2.37 | |
+| | | |<a href='results/tran_Lay_mc.html'>Lay_3std</a>|<span style='color:red'>**-10.77**</span> | 6.35 | <span style='color:red'>**23.47**</span> | |
 |**Temperature error (calibrated @ 25C)**|**t\_err\_min** || **Spec**  | **-10.00** | **0.00** | **10.00** | **C** |
-| | | |<a href='results/tran_Sch_typical.html'>Sch_typ</a>| | -4.17 |  | |
-| | | |<a href='results/tran_Sch_etc_notemp.html'>Sch_etc_notemp</a>|<span style='color:red'>**-62.49**</span> | -5.59 | -2.15 | |
-| | | |<a href='results/tran_Sch_mc.html'>Sch_3std</a>|<span style='color:red'>**-24.64**</span> | <span style='color:red'>**-10.04**</span> | 4.57 | |
-| | | |<a href='results/tran_Lay_typical.html'>Lay_typ</a>| | -6.51 |  | |
-| | | |<a href='results/tran_Lay_etc_notemp.html'>Lay_etc_notemp</a>|<span style='color:red'>**-98.17**</span> | -8.15 | -4.02 | |
-| | | |<a href='results/tran_Lay_mc.html'>Lay_3std</a>|<span style='color:red'>**-42.23**</span> | <span style='color:red'>**-13.59**</span> | <span style='color:red'>**15.05**</span> | |
+| | | |<a href='results/tran_Sch_typical.html'>Sch_typ</a>| | -0.16 |  | |
+| | | |<a href='results/tran_Sch_etc_notemp.html'>Sch_etc_notemp</a>|<span style='color:red'>**-52.04**</span> | -1.42 | 1.30 | |
+| | | |<a href='results/tran_Sch_mc.html'>Sch_3std</a>|<span style='color:red'>**-19.04**</span> | -6.71 | 5.61 | |
+| | | |<a href='results/tran_Lay_typical.html'>Lay_typ</a>| | -0.21 |  | |
+| | | |<a href='results/tran_Lay_etc_notemp.html'>Lay_etc_notemp</a>|<span style='color:red'>**-75.21**</span> | -2.07 | 1.27 | |
+| | | |<a href='results/tran_Lay_mc.html'>Lay_3std</a>|<span style='color:red'>**-29.64**</span> | -7.70 | <span style='color:red'>**14.24**</span> | |
 |**Temperature error 0-70C (calibrated @ 25C)**|**t\_err\_com\_max** || **Spec**  | **-10.00** | **0.00** | **10.00** | **C** |
-| | | |<a href='results/tran_Sch_typical.html'>Sch_typ</a>| | 0.14 |  | |
-| | | |<a href='results/tran_Sch_etc_notemp.html'>Sch_etc_notemp</a>|-1.83 | 0.08 | 1.90 | |
-| | | |<a href='results/tran_Sch_mc.html'>Sch_3std</a>|-3.51 | 2.08 | 7.67 | |
-| | | |<a href='results/tran_Lay_typical.html'>Lay_typ</a>| | 0.17 |  | |
-| | | |<a href='results/tran_Lay_etc_notemp.html'>Lay_etc_notemp</a>|-1.84 | 0.03 | 2.08 | |
-| | | |<a href='results/tran_Lay_mc.html'>Lay_3std</a>|-5.27 | 1.81 | 8.90 | |
+| | | |<a href='results/tran_Sch_typical.html'>Sch_typ</a>| | 0.00 |  | |
+| | | |<a href='results/tran_Sch_etc_notemp.html'>Sch_etc_notemp</a>|-2.03 | 0.03 | 1.86 | |
+| | | |<a href='results/tran_Sch_mc.html'>Sch_3std</a>|-2.94 | 2.58 | 8.09 | |
+| | | |<a href='results/tran_Lay_typical.html'>Lay_typ</a>| | 0.00 |  | |
+| | | |<a href='results/tran_Lay_etc_notemp.html'>Lay_etc_notemp</a>|-2.13 | 0.11 | 1.89 | |
+| | | |<a href='results/tran_Lay_mc.html'>Lay_3std</a>|-4.97 | 2.37 | 9.71 | |
 |**Temperature error 0-70C (calibrated @ 25C)**|**t\_err\_com\_min** || **Spec**  | **-10.00** | **0.00** | **10.00** | **C** |
-| | | |<a href='results/tran_Sch_typical.html'>Sch_typ</a>| | -1.06 |  | |
-| | | |<a href='results/tran_Sch_etc_notemp.html'>Sch_etc_notemp</a>|-5.09 | -1.16 | 0.72 | |
-| | | |<a href='results/tran_Sch_mc.html'>Sch_3std</a>|-7.90 | -3.24 | 1.41 | |
-| | | |<a href='results/tran_Lay_typical.html'>Lay_typ</a>| | -1.62 |  | |
-| | | |<a href='results/tran_Lay_etc_notemp.html'>Lay_etc_notemp</a>|-8.85 | -1.81 | 0.40 | |
-| | | |<a href='results/tran_Lay_mc.html'>Lay_3std</a>|<span style='color:red'>**-10.68**</span> | -3.53 | 3.61 | |
+| | | |<a href='results/tran_Sch_typical.html'>Sch_typ</a>| | -0.08 |  | |
+| | | |<a href='results/tran_Sch_etc_notemp.html'>Sch_etc_notemp</a>|-3.83 | -0.29 | 1.50 | |
+| | | |<a href='results/tran_Sch_mc.html'>Sch_3std</a>|-7.42 | -2.65 | 2.11 | |
+| | | |<a href='results/tran_Lay_typical.html'>Lay_typ</a>| | -0.12 |  | |
+| | | |<a href='results/tran_Lay_etc_notemp.html'>Lay_etc_notemp</a>|-6.61 | -0.49 | 1.64 | |
+| | | |<a href='results/tran_Lay_mc.html'>Lay_3std</a>|-8.51 | -2.36 | 3.79 | |
 

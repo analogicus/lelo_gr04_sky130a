@@ -23,10 +23,10 @@ For details see <a href='tran_Sch_mc.html'>tran_Sch_mc.html</a>
 |Oscillation frequency @ 125C|fosc\_125 | Spec | 3.598 MHz | 4.797 MHz | 5.996 MHz |
 | | | ('Sch',)|3.875 MHz | 4.491 MHz | 5.357 MHz |
 |Temperature error (calibrated @ 25C)|t\_err\_max | Spec | -10.00 C |  | 10.00 C |
-| | | ('Sch',)|-0.00 C | 3.09 C | 17.68 C |
+| | | ('Sch',)|0.73 C | 5.50 C | 20.04 C |
 |Temperature error (calibrated @ 25C)|t\_err\_min | Spec | -10.00 C |  | 10.00 C |
-| | | ('Sch',)|-22.37 C | -8.31 C | -2.08 C |
+| | | ('Sch',)|-16.62 C | -6.16 C | -0.29 C |
 |Temperature error 0-70C (calibrated @ 25C)|t\_err\_com\_max | Spec | -10.00 C |  | 10.00 C |
-| | | ('Sch',)|-0.00 C | 1.41 C | 8.27 C |
+| | | ('Sch',)|0.39 C | 2.21 C | 8.62 C |
 |Temperature error 0-70C (calibrated @ 25C)|t\_err\_com\_min | Spec | -10.00 C |  | 10.00 C |
-| | | ('Sch',)|-6.36 C | -3.30 C | -1.09 C |
+| | | ('Sch',)|-5.95 C | -2.67 C | -0.04 C |

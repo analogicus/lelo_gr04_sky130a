@@ -23,10 +23,10 @@ For details see <a href='tran_Lay_typical.html'>tran_Lay_typical.html</a>
 |Oscillation frequency @ 125C|fosc\_125 | Spec | 3.598 MHz | 4.797 MHz | 5.996 MHz |
 | | | ('Lay',)|3.550 MHz | 3.550 MHz | 3.550 MHz |
 |Temperature error (calibrated @ 25C)|t\_err\_max | Spec | -10.00 C |  | 10.00 C |
-| | | ('Lay',)|0.17 C | 0.17 C | 0.17 C |
+| | | ('Lay',)|0.00 C | 0.00 C | 0.00 C |
 |Temperature error (calibrated @ 25C)|t\_err\_min | Spec | -10.00 C |  | 10.00 C |
-| | | ('Lay',)|-6.51 C | -6.51 C | -6.51 C |
+| | | ('Lay',)|-0.21 C | -0.21 C | -0.21 C |
 |Temperature error 0-70C (calibrated @ 25C)|t\_err\_com\_max | Spec | -10.00 C |  | 10.00 C |
-| | | ('Lay',)|0.17 C | 0.17 C | 0.17 C |
+| | | ('Lay',)|0.00 C | 0.00 C | 0.00 C |
 |Temperature error 0-70C (calibrated @ 25C)|t\_err\_com\_min | Spec | -10.00 C |  | 10.00 C |
-| | | ('Lay',)|-1.62 C | -1.62 C | -1.62 C |
+| | | ('Lay',)|-0.12 C | -0.12 C | -0.12 C |

@@ -102,17 +102,17 @@ def main(name):
   # If name indicates typical run: use curve_fit to fit the expected function
   if "KttTtVt" in name:
     popt, pcov = curve_fit(
-      lambda x, a, b: #, c, d: 
-        1 / cap * (a + (x - 25) * b) / (vctat_25 + (x - 25) * vctat_slope), # / (c + (x - 25) * d),
+      lambda x, a, b, d: #, c
+        1 / cap * (a + (x - 25) * b) / (vctat_25 + (x - 25) * d), # c
       np.asarray(temps), np.asarray(osc_freqs),
-      p0=[iptat_25, iptat_slope]) #, vctat_25, vctat_slope])
+      p0=[iptat_25, iptat_slope, vctat_slope]) #, vctat_25
     
-    iptat_25, iptat_slope = popt #, vctat_25, vctat_slope
+    iptat_25, iptat_slope, vctat_slope = popt #, vctat_25
     cal = {
       "iptat_25": float(iptat_25),
       "iptat_slope": float(iptat_slope),
       # "vctat_25": float(vctat_25),
-      # "vctat_slope": float(vctat_slope)
+      "vctat_slope": float(vctat_slope)
     }
     with open("calibration_typical.yaml","w") as fo:
       yaml.dump(cal, fo)
@@ -127,13 +127,13 @@ def main(name):
         iptat_25 = cal["iptat_25"]
         iptat_slope = cal["iptat_slope"]
         # vctat_25 = cal["vctat_25"]
-        # vctat_slope = cal["vctat_slope"]
+        vctat_slope = cal["vctat_slope"]
       except:
         print(f"INFO: Could not find typical calibration file")
         iptat_25 = IPTAT_25
         iptat_slope = IPTAT_SLOPE
         # vctat_25 = VCTAT_25
-        # vctat_slope = VCTAT_SLOPE
+        vctat_slope = VCTAT_SLOPE
 
   expected_freqs = 1 / cap * \
     (iptat_25 + (np.asarray(temps) - 25) * iptat_slope) / \
@@ -205,19 +205,22 @@ def main(name):
         index_back = index + 1
 
       temp_range = temps[index_back] - temps[index_front]
-      t_err_coms.append(
+      t_err_coms.append(float(
         error_temps[index_front] * (temps[index_back] - temp) / temp_range +
         error_temps[index_back] * (temp - temps[index_front]) / temp_range
-      )
+      ))
 
   # Get other errors between 0-70
   for i in range(len(temps)):
     if temps[i] >= 0 and temps[i] <= 70:
-      t_err_coms.append(error_temps[i])
+      t_err_coms.append(float(error_temps[i]))
   
   # Output commercial errors
   obj["t_err_com_max"] = float(np.max(t_err_coms))
   obj["t_err_com_min"] = float(np.min(t_err_coms))
+  obj["temps"] = temps
+  obj["t_err"] = error_temps.astype(float).tolist()
+  obj["t_err_coms"] = t_err_coms
 
   # Plot results
   plt.figure()

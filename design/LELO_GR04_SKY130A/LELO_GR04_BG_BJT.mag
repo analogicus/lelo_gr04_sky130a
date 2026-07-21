@@ -1,7 +1,7 @@
 magic
 tech sky130A
 magscale 1 2
-timestamp 1774021176
+timestamp 1784647331
 << psubdiff >>
 rect 3 4363 63 4397
 rect 4337 4363 4397 4397
@@ -49,7 +49,7 @@ rect 3400 1000 3800 3400
 rect 600 600 3800 1000
 use sky130_fd_pr__rf_pnp_05v5_W3p40L3p40  sky130_fd_pr__rf_pnp_05v5_W3p40L3p40_0 $PDKPATH/libs.ref/sky130_fd_pr/mag
 array 0 2 1410 0 2 1410
-timestamp 1767376183
+timestamp 1779375505
 transform 1 0 120 0 1 120
 box 0 0 1340 1340
 << labels >>

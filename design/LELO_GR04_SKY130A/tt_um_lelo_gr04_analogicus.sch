@@ -20,11 +20,18 @@ N -220 -170 -170 -170 {lab=VGND}
 N 180 -210 190 -210 {lab=uo_out[0]}
 N 250 -210 310 -210 {lab=uo_out[0]}
 N 190 -210 250 -210 {lab=uo_out[0]}
-N -240 -190 -170 -190 {lab=uo_out[1]}
+N -450 -200 -380 -200 {lab=uo_out[1]}
 N -170 -250 -170 -210 {lab=VDPWR}
 N 60 -690 300 -690 {lab=uio_out[7:0]}
 N 300 -690 300 -590 {lab=uio_out[7:0]}
 N 300 -590 360 -590 {lab=uio_out[7:0]}
+N -390 -150 -340 -150 {lab=VGND}
+N -290 -190 -170 -190 {lab=PWRUP_INT}
+N -450 -180 -380 -180 {lab=uo_out[1]}
+N -330 -380 -330 -350 {lab=VGND}
+N -330 -350 -280 -350 {lab=VGND}
+N -330 -480 -330 -440 {lab=ui_in[0],ui_in[1],rst_n}
+N -330 -480 -250 -480 {lab=ui_in[0],ui_in[1],rst_n}
 C {devices/opin.sym} 370 -720 0 0 {name=p4 lab=uo_out[7:0]}
 C {devices/opin.sym} 360 -590 0 0 {name=p6 lab=uio_out[7:0]}
 C {JNW_TR_SKY130A/JNWTR_TAPCELLB_CV.sym} -40 -470 0 0 {name=x8 }
@@ -45,7 +52,7 @@ C {devices/ipin.sym} -490 -470 0 0 {name=p5 lab=uio_in[7:0]}
 C {devices/ipin.sym} -490 -350 0 0 {name=p8 lab=ena}
 C {devices/ipin.sym} -490 -250 0 0 {name=p10 lab=rst_n}
 C {devices/lab_wire.sym} 380 -210 0 0 {name=p12 sig_type=std_logic lab=uo_out[0]}
-C {devices/lab_wire.sym} -240 -190 0 0 {name=p25 sig_type=std_logic lab=uo_out[1]}
+C {devices/lab_wire.sym} -450 -200 0 0 {name=p25 sig_type=std_logic lab=uo_out[1]}
 C {devices/lab_wire.sym} -170 -170 0 0 {name=p9 sig_type=std_logic lab=VGND}
 C {devices/lab_wire.sym} -170 -250 0 0 {name=p11 sig_type=std_logic lab=VDPWR}
 C {LELO_GR04_SKY130A/LELO_GR04.sym} -20 -190 0 0 {name=x1}
@@ -59,3 +66,15 @@ C {devices/lab_wire.sym} 60 -630 0 1 {name=p17 sig_type=std_logic lab=rst_n}
 C {devices/lab_wire.sym} 60 -610 0 1 {name=p18 sig_type=std_logic lab=ui_in[0]}
 C {devices/lab_wire.sym} -90 -740 0 0 {name=p20 sig_type=std_logic lab=VDPWR}
 C {devices/lab_wire.sym} -90 -580 0 0 {name=p21 sig_type=std_logic lab=VGND}
+C {JNW_TR_SKY130A/JNWTR_ORX1_CV.sym} -380 -180 0 0 {name=x3 }
+C {devices/lab_wire.sym} -340 -150 0 0 {name=p19 sig_type=std_logic lab=VGND}
+C {devices/lab_wire.sym} -220 -190 0 0 {name=p22 sig_type=std_logic lab=PWRUP_INT}
+C {devices/lab_wire.sym} -450 -180 0 0 {name=p23 sig_type=std_logic lab=ui_in[1]}
+C {sky130_fd_pr/diode.sym} -330 -410 0 0 {name=D1[2:0]
+model=diode_pw2nd_05v5
+area=2.025e11
+perim=1.8e6
+spiceprefix=X
+}
+C {devices/lab_wire.sym} -280 -350 0 0 {name=p28 sig_type=std_logic lab=VGND}
+C {devices/lab_wire.sym} -300 -480 0 1 {name=p29 sig_type=std_logic lab=ui_in[0],ui_in[1],rst_n}

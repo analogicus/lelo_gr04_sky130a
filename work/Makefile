@@ -11,7 +11,8 @@
 
 PREFIX=
 LIB=LELO_GR04_SKY130A
-CELL=LELO_GR04
+#CELL=LELO_GR04
+CELL=tt_um_lelo_gr04_analogicus
 TT_CELL=tt_um_lelo_gr04_analogicus
 VERILOG_FILE=../rtl/osc_measure.pnl.v
 

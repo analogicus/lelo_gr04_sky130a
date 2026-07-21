@@ -1,11 +1,7 @@
 magic
 tech sky130A
 magscale 1 2
-timestamp 1775043515
-<< checkpaint >>
-rect 6940 5120 16160 7460
-rect 4840 -840 16160 5120
-rect 6940 -1260 16160 -840
+timestamp 1784647331
 << locali >>
 rect 0 5990 14900 6200
 rect 0 5810 4978 5990
@@ -234,11 +230,11 @@ timestamp 1740610800
 transform 1 0 5984 0 1 5188
 box -184 -128 1848 608
 use LELO_GR04_BG_BJT  xB ../LELO_GR04_SKY130A
-timestamp 1774021176
+timestamp 1784647331
 transform 1 0 -3 0 1 397
 box 3 3 4397 4397
 use JNWTR_RPPO4  xC ../JNW_TR_SKY130A
-timestamp 1775043515
+timestamp 1784647331
 transform 1 0 6100 0 1 420
 box 0 0 1880 3440
 use LELO_GR04_BG_OUTPUT  xD ../LELO_GR04_SKY130A
@@ -246,7 +242,7 @@ timestamp 1774113207
 transform 1 0 14900 0 1 0
 box 0 0 2800 6200
 use LELO_GR04_BG_OTA_PMOS  xE ../LELO_GR04_SKY130A
-timestamp 1774040743
+timestamp 1784647331
 transform 1 0 8200 0 1 0
 box 0 0 6700 6200
 use JNWTR_CAPX1  xF ../JNW_TR_SKY130A

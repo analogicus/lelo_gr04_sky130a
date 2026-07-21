@@ -1,7 +1,7 @@
 magic
 tech sky130A
 magscale 1 2
-timestamp 1774655594
+timestamp 1784647331
 << viali >>
 rect 1409 14569 1443 14603
 rect 1869 14569 1903 14603
@@ -6306,1192 +6306,1192 @@ rect 5048 1056 5064 1120
 rect 5128 1056 5144 1120
 rect 5208 1056 5216 1120
 rect 4816 1040 5216 1056
-use sky130_fd_sc_hd__inv_2  _38_
-timestamp 1
+use sky130_fd_sc_hd__inv_2  _38_ $PDKPATH/libs.ref/sky130_fd_sc_hd/mag
+timestamp 1779375505
 transform 1 0 1472 0 1 3264
 box -38 -48 314 592
-use sky130_fd_sc_hd__a21o_1  _39_
-timestamp 1
+use sky130_fd_sc_hd__a21o_1  _39_ $PDKPATH/libs.ref/sky130_fd_sc_hd/mag
+timestamp 1779375505
 transform -1 0 2300 0 1 3264
 box -38 -48 590 592
-use sky130_fd_sc_hd__and2_1  _40_
-timestamp 1
+use sky130_fd_sc_hd__and2_1  _40_ $PDKPATH/libs.ref/sky130_fd_sc_hd/mag
+timestamp 1779375505
 transform -1 0 3312 0 1 3264
 box -38 -48 498 592
-use sky130_fd_sc_hd__mux2_1  _41_
-timestamp 1
+use sky130_fd_sc_hd__mux2_1  _41_ $PDKPATH/libs.ref/sky130_fd_sc_hd/mag
+timestamp 1779375505
 transform 1 0 2116 0 -1 14144
 box -38 -48 866 592
 use sky130_fd_sc_hd__mux2_1  _42_
-timestamp 1
+timestamp 1779375505
 transform 1 0 1840 0 1 11968
 box -38 -48 866 592
 use sky130_fd_sc_hd__mux2_1  _43_
-timestamp 1
+timestamp 1779375505
 transform 1 0 2208 0 -1 10880
 box -38 -48 866 592
 use sky130_fd_sc_hd__mux2_1  _44_
-timestamp 1
+timestamp 1779375505
 transform 1 0 3128 0 -1 13056
 box -38 -48 866 592
 use sky130_fd_sc_hd__mux2_1  _45_
-timestamp 1
+timestamp 1779375505
 transform 1 0 3680 0 1 13056
 box -38 -48 866 592
 use sky130_fd_sc_hd__mux2_1  _46_
-timestamp 1
+timestamp 1779375505
 transform 1 0 4876 0 -1 11968
 box -38 -48 866 592
 use sky130_fd_sc_hd__mux2_1  _47_
-timestamp 1
+timestamp 1779375505
 transform 1 0 5336 0 -1 14144
 box -38 -48 866 592
 use sky130_fd_sc_hd__mux2_1  _48_
-timestamp 1
+timestamp 1779375505
 transform 1 0 5520 0 1 10880
 box -38 -48 866 592
-use sky130_fd_sc_hd__a21oi_1  _49_
-timestamp 1
+use sky130_fd_sc_hd__a21oi_1  _49_ $PDKPATH/libs.ref/sky130_fd_sc_hd/mag
+timestamp 1779375505
 transform 1 0 3864 0 -1 5440
 box -38 -48 406 592
-use sky130_fd_sc_hd__o21a_1  _50_
-timestamp 1
+use sky130_fd_sc_hd__o21a_1  _50_ $PDKPATH/libs.ref/sky130_fd_sc_hd/mag
+timestamp 1779375505
 transform 1 0 4416 0 1 4352
 box -38 -48 590 592
 use sky130_fd_sc_hd__a21oi_1  _51_
-timestamp 1
+timestamp 1779375505
 transform 1 0 5060 0 -1 6528
 box -38 -48 406 592
-use sky130_fd_sc_hd__and3_1  _52_
-timestamp 1
+use sky130_fd_sc_hd__and3_1  _52_ $PDKPATH/libs.ref/sky130_fd_sc_hd/mag
+timestamp 1779375505
 transform -1 0 5060 0 -1 6528
 box -38 -48 498 592
-use sky130_fd_sc_hd__nor3_1  _53_
-timestamp 1
+use sky130_fd_sc_hd__nor3_1  _53_ $PDKPATH/libs.ref/sky130_fd_sc_hd/mag
+timestamp 1779375505
 transform -1 0 3588 0 1 5440
 box -38 -48 406 592
 use sky130_fd_sc_hd__a21oi_1  _54_
-timestamp 1
+timestamp 1779375505
 transform 1 0 2668 0 1 6528
 box -38 -48 406 592
 use sky130_fd_sc_hd__o21a_1  _55_
-timestamp 1
+timestamp 1779375505
 transform 1 0 2116 0 -1 6528
 box -38 -48 590 592
 use sky130_fd_sc_hd__a21oi_1  _56_
-timestamp 1
+timestamp 1779375505
 transform -1 0 2668 0 1 6528
 box -38 -48 406 592
 use sky130_fd_sc_hd__and2_1  _57_
-timestamp 1
+timestamp 1779375505
 transform -1 0 4784 0 1 7616
 box -38 -48 498 592
 use sky130_fd_sc_hd__and2_1  _58_
-timestamp 1
+timestamp 1779375505
 transform 1 0 3220 0 -1 7616
 box -38 -48 498 592
 use sky130_fd_sc_hd__nor3_1  _59_
-timestamp 1
+timestamp 1779375505
 transform 1 0 3680 0 -1 7616
 box -38 -48 406 592
 use sky130_fd_sc_hd__and3_1  _60_
-timestamp 1
+timestamp 1779375505
 transform -1 0 4324 0 1 7616
 box -38 -48 498 592
-use sky130_fd_sc_hd__nor2_1  _61_
-timestamp 1
+use sky130_fd_sc_hd__nor2_1  _61_ $PDKPATH/libs.ref/sky130_fd_sc_hd/mag
+timestamp 1779375505
 transform -1 0 2300 0 1 8704
 box -38 -48 314 592
 use sky130_fd_sc_hd__o21a_1  _62_
-timestamp 1
+timestamp 1779375505
 transform 1 0 2300 0 1 8704
 box -38 -48 590 592
-use sky130_fd_sc_hd__and4_2  _63_
-timestamp 1
+use sky130_fd_sc_hd__and4_2  _63_ $PDKPATH/libs.ref/sky130_fd_sc_hd/mag
+timestamp 1779375505
 transform 1 0 3680 0 1 8704
 box -38 -48 774 592
 use sky130_fd_sc_hd__nor2_1  _64_
-timestamp 1
+timestamp 1779375505
 transform -1 0 3588 0 1 7616
 box -38 -48 314 592
 use sky130_fd_sc_hd__o21a_1  _65_
-timestamp 1
+timestamp 1779375505
 transform 1 0 3036 0 1 8704
 box -38 -48 590 592
 use sky130_fd_sc_hd__a21oi_1  _66_
-timestamp 1
+timestamp 1779375505
 transform -1 0 5428 0 1 7616
 box -38 -48 406 592
 use sky130_fd_sc_hd__o21a_1  _67_
-timestamp 1
+timestamp 1779375505
 transform 1 0 5060 0 -1 7616
 box -38 -48 590 592
 use sky130_fd_sc_hd__a21oi_1  _68_
-timestamp 1
+timestamp 1779375505
 transform -1 0 6164 0 -1 8704
 box -38 -48 406 592
-use sky130_fd_sc_hd__a31o_1  _69_
-timestamp 1
+use sky130_fd_sc_hd__a31o_1  _69_ $PDKPATH/libs.ref/sky130_fd_sc_hd/mag
+timestamp 1779375505
 transform -1 0 5796 0 -1 8704
 box -38 -48 682 592
 use sky130_fd_sc_hd__nor2_1  _70_
-timestamp 1
+timestamp 1779375505
 transform 1 0 5796 0 -1 9792
 box -38 -48 314 592
 use sky130_fd_sc_hd__a31o_1  _71_
-timestamp 1
+timestamp 1779375505
 transform 1 0 4784 0 -1 10880
 box -38 -48 682 592
-use sky130_fd_sc_hd__a41o_1  _72_
-timestamp 1
+use sky130_fd_sc_hd__a41o_1  _72_ $PDKPATH/libs.ref/sky130_fd_sc_hd/mag
+timestamp 1779375505
 transform 1 0 5060 0 -1 9792
 box -38 -48 774 592
-use sky130_fd_sc_hd__and2b_1  _73_
-timestamp 1
+use sky130_fd_sc_hd__and2b_1  _73_ $PDKPATH/libs.ref/sky130_fd_sc_hd/mag
+timestamp 1779375505
 transform -1 0 5060 0 -1 9792
 box -38 -48 590 592
 use sky130_fd_sc_hd__nor2_1  _74_
-timestamp 1
+timestamp 1779375505
 transform -1 0 3864 0 -1 4352
 box -38 -48 314 592
 use sky130_fd_sc_hd__o21a_1  _75_
-timestamp 1
+timestamp 1779375505
 transform 1 0 3036 0 -1 4352
 box -38 -48 590 592
-use sky130_fd_sc_hd__dfrtp_1  _76_
-timestamp 1
+use sky130_fd_sc_hd__dfrtp_1  _76_ $PDKPATH/libs.ref/sky130_fd_sc_hd/mag
+timestamp 1779375505
 transform 1 0 1288 0 -1 13056
 box -38 -48 1878 592
 use sky130_fd_sc_hd__dfrtp_1  _77_
-timestamp 1
+timestamp 1779375505
 transform 1 0 1288 0 -1 11968
 box -38 -48 1878 592
 use sky130_fd_sc_hd__dfrtp_1  _78_
-timestamp 1
+timestamp 1779375505
 transform 1 0 1380 0 1 10880
 box -38 -48 1878 592
 use sky130_fd_sc_hd__dfrtp_1  _79_
-timestamp 1
+timestamp 1779375505
 transform -1 0 3588 0 1 13056
 box -38 -48 1878 592
 use sky130_fd_sc_hd__dfrtp_1  _80_
-timestamp 1
+timestamp 1779375505
 transform 1 0 3036 0 -1 14144
 box -38 -48 1878 592
 use sky130_fd_sc_hd__dfrtp_1  _81_
-timestamp 1
+timestamp 1779375505
 transform 1 0 4140 0 -1 13056
 box -38 -48 1878 592
 use sky130_fd_sc_hd__dfrtp_1  _82_
-timestamp 1
+timestamp 1779375505
 transform 1 0 4600 0 1 13056
 box -38 -48 1878 592
 use sky130_fd_sc_hd__dfrtp_1  _83_
-timestamp 1
+timestamp 1779375505
 transform 1 0 4692 0 1 11968
 box -38 -48 1878 592
-use sky130_fd_sc_hd__dfstp_1  _84_
-timestamp 1
+use sky130_fd_sc_hd__dfstp_1  _84_ $PDKPATH/libs.ref/sky130_fd_sc_hd/mag
+timestamp 1779375505
 transform 1 0 1748 0 -1 3264
 box -38 -48 1970 592
 use sky130_fd_sc_hd__dfrtp_1  _85_
-timestamp 1
+timestamp 1779375505
 transform 1 0 3680 0 -1 3264
 box -38 -48 1878 592
 use sky130_fd_sc_hd__dfrtp_1  _86_
-timestamp 1
+timestamp 1779375505
 transform 1 0 1564 0 1 2176
 box -38 -48 1878 592
-use sky130_fd_sc_hd__dfrtp_4  _87_
-timestamp 1
+use sky130_fd_sc_hd__dfrtp_4  _87_ $PDKPATH/libs.ref/sky130_fd_sc_hd/mag
+timestamp 1779375505
 transform 1 0 4232 0 1 3264
 box -38 -48 2154 592
 use sky130_fd_sc_hd__dfrtp_1  _88_
-timestamp 1
+timestamp 1779375505
 transform 1 0 4232 0 -1 5440
 box -38 -48 1878 592
 use sky130_fd_sc_hd__dfrtp_1  _89_
-timestamp 1
+timestamp 1779375505
 transform 1 0 3956 0 1 5440
 box -38 -48 1878 592
 use sky130_fd_sc_hd__dfrtp_1  _90_
-timestamp 1
+timestamp 1779375505
 transform 1 0 1380 0 1 5440
 box -38 -48 1878 592
 use sky130_fd_sc_hd__dfrtp_1  _91_
-timestamp 1
+timestamp 1779375505
 transform -1 0 3220 0 -1 7616
 box -38 -48 1878 592
 use sky130_fd_sc_hd__dfrtp_1  _92_
-timestamp 1
+timestamp 1779375505
 transform 1 0 1472 0 1 7616
 box -38 -48 1878 592
 use sky130_fd_sc_hd__dfrtp_1  _93_
-timestamp 1
+timestamp 1779375505
 transform 1 0 2668 0 -1 9792
 box -38 -48 1878 592
-use sky130_fd_sc_hd__dfrtp_2  _94_
-timestamp 1
+use sky130_fd_sc_hd__dfrtp_2  _94_ $PDKPATH/libs.ref/sky130_fd_sc_hd/mag
+timestamp 1779375505
 transform 1 0 4692 0 1 6528
 box -38 -48 1970 592
 use sky130_fd_sc_hd__dfrtp_1  _95_
-timestamp 1
+timestamp 1779375505
 transform 1 0 4600 0 1 8704
 box -38 -48 1878 592
 use sky130_fd_sc_hd__dfrtp_1  _96_
-timestamp 1
+timestamp 1779375505
 transform 1 0 4600 0 1 9792
 box -38 -48 1878 592
 use sky130_fd_sc_hd__dfrtp_1  _97_
-timestamp 1
+timestamp 1779375505
 transform -1 0 3128 0 1 4352
 box -38 -48 1878 592
-use sky130_fd_sc_hd__clkbuf_16  clkbuf_0_clk
-timestamp 1
+use sky130_fd_sc_hd__clkbuf_16  clkbuf_0_clk $PDKPATH/libs.ref/sky130_fd_sc_hd/mag
+timestamp 1779375505
 transform 1 0 3036 0 -1 8704
 box -38 -48 1878 592
 use sky130_fd_sc_hd__clkbuf_16  clkbuf_1_0__f_clk
-timestamp 1
+timestamp 1779375505
 transform -1 0 4600 0 -1 6528
 box -38 -48 1878 592
 use sky130_fd_sc_hd__clkbuf_16  clkbuf_1_1__f_clk
-timestamp 1
+timestamp 1779375505
 transform 1 0 3680 0 1 10880
 box -38 -48 1878 592
-use sky130_fd_sc_hd__clkbuf_4  clkload0
-timestamp 1
+use sky130_fd_sc_hd__clkbuf_4  clkload0 $PDKPATH/libs.ref/sky130_fd_sc_hd/mag
+timestamp 1779375505
 transform 1 0 2760 0 -1 5440
 box -38 -48 590 592
-use sky130_fd_sc_hd__buf_2  fanout13
-timestamp 1
+use sky130_fd_sc_hd__buf_2  fanout13 $PDKPATH/libs.ref/sky130_fd_sc_hd/mag
+timestamp 1779375505
 transform 1 0 3680 0 1 4352
 box -38 -48 406 592
 use sky130_fd_sc_hd__clkbuf_4  fanout14
-timestamp 1
+timestamp 1779375505
 transform 1 0 2484 0 -1 8704
 box -38 -48 590 592
 use sky130_fd_sc_hd__clkbuf_4  fanout15
-timestamp 1
+timestamp 1779375505
 transform 1 0 2300 0 1 3264
 box -38 -48 590 592
-use sky130_ef_sc_hd__decap_12  FILLER_0_3
-timestamp 1636968456
+use sky130_ef_sc_hd__decap_12  FILLER_0_3 $PDKPATH/libs.ref/sky130_fd_sc_hd/mag
+timestamp 1779375505
 transform 1 0 1288 0 1 1088
 box -38 -48 1142 592
 use sky130_ef_sc_hd__decap_12  FILLER_0_15
-timestamp 1636968456
+timestamp 1779375505
 transform 1 0 2392 0 1 1088
 box -38 -48 1142 592
-use sky130_fd_sc_hd__fill_1  FILLER_0_27
-timestamp 1
+use sky130_fd_sc_hd__fill_1  FILLER_0_27 $PDKPATH/libs.ref/sky130_fd_sc_hd/mag
+timestamp 1779375505
 transform 1 0 3496 0 1 1088
 box -38 -48 130 592
 use sky130_ef_sc_hd__decap_12  FILLER_0_29
-timestamp 1636968456
+timestamp 1779375505
 transform 1 0 3680 0 1 1088
 box -38 -48 1142 592
 use sky130_ef_sc_hd__decap_12  FILLER_0_41
-timestamp 1636968456
+timestamp 1779375505
 transform 1 0 4784 0 1 1088
 box -38 -48 1142 592
-use sky130_fd_sc_hd__decap_3  FILLER_0_53
-timestamp 1
+use sky130_fd_sc_hd__decap_3  FILLER_0_53 $PDKPATH/libs.ref/sky130_fd_sc_hd/mag
+timestamp 1779375505
 transform 1 0 5888 0 1 1088
 box -38 -48 314 592
-use sky130_fd_sc_hd__decap_4  FILLER_0_57
-timestamp 1
+use sky130_fd_sc_hd__decap_4  FILLER_0_57 $PDKPATH/libs.ref/sky130_fd_sc_hd/mag
+timestamp 1779375505
 transform 1 0 6256 0 1 1088
 box -38 -48 406 592
 use sky130_fd_sc_hd__fill_1  FILLER_0_61
-timestamp 1
+timestamp 1779375505
 transform 1 0 6624 0 1 1088
 box -38 -48 130 592
 use sky130_ef_sc_hd__decap_12  FILLER_1_3
-timestamp 1636968456
+timestamp 1779375505
 transform 1 0 1288 0 -1 2176
 box -38 -48 1142 592
 use sky130_ef_sc_hd__decap_12  FILLER_1_15
-timestamp 1636968456
+timestamp 1779375505
 transform 1 0 2392 0 -1 2176
 box -38 -48 1142 592
 use sky130_ef_sc_hd__decap_12  FILLER_1_27
-timestamp 1636968456
+timestamp 1779375505
 transform 1 0 3496 0 -1 2176
 box -38 -48 1142 592
 use sky130_ef_sc_hd__decap_12  FILLER_1_39
-timestamp 1636968456
+timestamp 1779375505
 transform 1 0 4600 0 -1 2176
 box -38 -48 1142 592
 use sky130_fd_sc_hd__decap_4  FILLER_1_51
-timestamp 1
+timestamp 1779375505
 transform 1 0 5704 0 -1 2176
 box -38 -48 406 592
 use sky130_fd_sc_hd__fill_1  FILLER_1_55
-timestamp 1
+timestamp 1779375505
 transform 1 0 6072 0 -1 2176
 box -38 -48 130 592
 use sky130_fd_sc_hd__decap_4  FILLER_1_57
-timestamp 1
+timestamp 1779375505
 transform 1 0 6256 0 -1 2176
 box -38 -48 406 592
 use sky130_fd_sc_hd__fill_1  FILLER_1_61
-timestamp 1
+timestamp 1779375505
 transform 1 0 6624 0 -1 2176
 box -38 -48 130 592
 use sky130_fd_sc_hd__decap_3  FILLER_2_3
-timestamp 1
+timestamp 1779375505
 transform 1 0 1288 0 1 2176
 box -38 -48 314 592
-use sky130_fd_sc_hd__fill_2  FILLER_2_26
-timestamp 1
+use sky130_fd_sc_hd__fill_2  FILLER_2_26 $PDKPATH/libs.ref/sky130_fd_sc_hd/mag
+timestamp 1779375505
 transform 1 0 3404 0 1 2176
 box -38 -48 222 592
 use sky130_ef_sc_hd__decap_12  FILLER_2_37
-timestamp 1636968456
+timestamp 1779375505
 transform 1 0 4416 0 1 2176
 box -38 -48 1142 592
 use sky130_ef_sc_hd__decap_12  FILLER_2_49
-timestamp 1636968456
+timestamp 1779375505
 transform 1 0 5520 0 1 2176
 box -38 -48 1142 592
 use sky130_fd_sc_hd__fill_1  FILLER_2_61
-timestamp 1
+timestamp 1779375505
 transform 1 0 6624 0 1 2176
 box -38 -48 130 592
 use sky130_fd_sc_hd__decap_4  FILLER_3_3
-timestamp 1
+timestamp 1779375505
 transform 1 0 1288 0 -1 3264
 box -38 -48 406 592
 use sky130_fd_sc_hd__fill_1  FILLER_3_7
-timestamp 1
+timestamp 1779375505
 transform 1 0 1656 0 -1 3264
 box -38 -48 130 592
-use sky130_fd_sc_hd__decap_6  FILLER_3_49
-timestamp 1
+use sky130_fd_sc_hd__decap_6  FILLER_3_49 $PDKPATH/libs.ref/sky130_fd_sc_hd/mag
+timestamp 1779375505
 transform 1 0 5520 0 -1 3264
 box -38 -48 590 592
 use sky130_fd_sc_hd__fill_1  FILLER_3_55
-timestamp 1
+timestamp 1779375505
 transform 1 0 6072 0 -1 3264
 box -38 -48 130 592
 use sky130_fd_sc_hd__decap_4  FILLER_3_57
-timestamp 1
+timestamp 1779375505
 transform 1 0 6256 0 -1 3264
 box -38 -48 406 592
 use sky130_fd_sc_hd__fill_1  FILLER_3_61
-timestamp 1
+timestamp 1779375505
 transform 1 0 6624 0 -1 3264
 box -38 -48 130 592
 use sky130_fd_sc_hd__fill_2  FILLER_4_3
-timestamp 1
+timestamp 1779375505
 transform 1 0 1288 0 1 3264
 box -38 -48 222 592
 use sky130_fd_sc_hd__decap_3  FILLER_4_25
-timestamp 1
+timestamp 1779375505
 transform 1 0 3312 0 1 3264
 box -38 -48 314 592
 use sky130_fd_sc_hd__decap_6  FILLER_4_29
-timestamp 1
+timestamp 1779375505
 transform 1 0 3680 0 1 3264
 box -38 -48 590 592
 use sky130_fd_sc_hd__decap_4  FILLER_4_58
-timestamp 1
+timestamp 1779375505
 transform 1 0 6348 0 1 3264
 box -38 -48 406 592
-use sky130_fd_sc_hd__decap_8  FILLER_5_3
-timestamp 1
+use sky130_fd_sc_hd__decap_8  FILLER_5_3 $PDKPATH/libs.ref/sky130_fd_sc_hd/mag
+timestamp 1779375505
 transform 1 0 1288 0 -1 4352
 box -38 -48 774 592
 use sky130_fd_sc_hd__decap_3  FILLER_5_11
-timestamp 1
+timestamp 1779375505
 transform 1 0 2024 0 -1 4352
 box -38 -48 314 592
 use sky130_ef_sc_hd__decap_12  FILLER_5_31
-timestamp 1636968456
+timestamp 1779375505
 transform 1 0 3864 0 -1 4352
 box -38 -48 1142 592
 use sky130_fd_sc_hd__decap_4  FILLER_5_51
-timestamp 1
+timestamp 1779375505
 transform 1 0 5704 0 -1 4352
 box -38 -48 406 592
 use sky130_fd_sc_hd__fill_1  FILLER_5_55
-timestamp 1
+timestamp 1779375505
 transform 1 0 6072 0 -1 4352
 box -38 -48 130 592
 use sky130_fd_sc_hd__decap_4  FILLER_5_57
-timestamp 1
+timestamp 1779375505
 transform 1 0 6256 0 -1 4352
 box -38 -48 406 592
 use sky130_fd_sc_hd__fill_1  FILLER_5_61
-timestamp 1
+timestamp 1779375505
 transform 1 0 6624 0 -1 4352
 box -38 -48 130 592
 use sky130_fd_sc_hd__decap_4  FILLER_6_23
-timestamp 1
+timestamp 1779375505
 transform 1 0 3128 0 1 4352
 box -38 -48 406 592
 use sky130_fd_sc_hd__fill_1  FILLER_6_27
-timestamp 1
+timestamp 1779375505
 transform 1 0 3496 0 1 4352
 box -38 -48 130 592
 use sky130_fd_sc_hd__decap_4  FILLER_6_33
-timestamp 1
+timestamp 1779375505
 transform 1 0 4048 0 1 4352
 box -38 -48 406 592
 use sky130_ef_sc_hd__decap_12  FILLER_6_43
-timestamp 1636968456
+timestamp 1779375505
 transform 1 0 4968 0 1 4352
 box -38 -48 1142 592
 use sky130_fd_sc_hd__decap_6  FILLER_6_55
-timestamp 1
+timestamp 1779375505
 transform 1 0 6072 0 1 4352
 box -38 -48 590 592
 use sky130_fd_sc_hd__fill_1  FILLER_6_61
-timestamp 1
+timestamp 1779375505
 transform 1 0 6624 0 1 4352
 box -38 -48 130 592
 use sky130_fd_sc_hd__decap_6  FILLER_7_13
-timestamp 1
+timestamp 1779375505
 transform 1 0 2208 0 -1 5440
 box -38 -48 590 592
 use sky130_fd_sc_hd__decap_6  FILLER_7_25
-timestamp 1
+timestamp 1779375505
 transform 1 0 3312 0 -1 5440
 box -38 -48 590 592
 use sky130_fd_sc_hd__fill_1  FILLER_7_55
-timestamp 1
+timestamp 1779375505
 transform 1 0 6072 0 -1 5440
 box -38 -48 130 592
 use sky130_fd_sc_hd__decap_4  FILLER_7_57
-timestamp 1
+timestamp 1779375505
 transform 1 0 6256 0 -1 5440
 box -38 -48 406 592
 use sky130_fd_sc_hd__fill_1  FILLER_7_61
-timestamp 1
+timestamp 1779375505
 transform 1 0 6624 0 -1 5440
 box -38 -48 130 592
 use sky130_fd_sc_hd__fill_1  FILLER_8_3
-timestamp 1
+timestamp 1779375505
 transform 1 0 1288 0 1 5440
 box -38 -48 130 592
 use sky130_fd_sc_hd__decap_3  FILLER_8_29
-timestamp 1
+timestamp 1779375505
 transform 1 0 3680 0 1 5440
 box -38 -48 314 592
 use sky130_fd_sc_hd__decap_8  FILLER_8_52
-timestamp 1
+timestamp 1779375505
 transform 1 0 5796 0 1 5440
 box -38 -48 774 592
 use sky130_fd_sc_hd__fill_2  FILLER_8_60
-timestamp 1
+timestamp 1779375505
 transform 1 0 6532 0 1 5440
 box -38 -48 222 592
 use sky130_fd_sc_hd__decap_8  FILLER_9_3
-timestamp 1
+timestamp 1779375505
 transform 1 0 1288 0 -1 6528
 box -38 -48 774 592
 use sky130_fd_sc_hd__fill_1  FILLER_9_11
-timestamp 1
+timestamp 1779375505
 transform 1 0 2024 0 -1 6528
 box -38 -48 130 592
 use sky130_fd_sc_hd__fill_1  FILLER_9_18
-timestamp 1
+timestamp 1779375505
 transform 1 0 2668 0 -1 6528
 box -38 -48 130 592
 use sky130_fd_sc_hd__decap_8  FILLER_9_48
-timestamp 1
+timestamp 1779375505
 transform 1 0 5428 0 -1 6528
 box -38 -48 774 592
 use sky130_fd_sc_hd__decap_4  FILLER_9_57
-timestamp 1
+timestamp 1779375505
 transform 1 0 6256 0 -1 6528
 box -38 -48 406 592
 use sky130_fd_sc_hd__fill_1  FILLER_9_61
-timestamp 1
+timestamp 1779375505
 transform 1 0 6624 0 -1 6528
 box -38 -48 130 592
 use sky130_fd_sc_hd__decap_8  FILLER_10_6
-timestamp 1
+timestamp 1779375505
 transform 1 0 1564 0 1 6528
 box -38 -48 774 592
 use sky130_fd_sc_hd__decap_6  FILLER_10_22
-timestamp 1
+timestamp 1779375505
 transform 1 0 3036 0 1 6528
 box -38 -48 590 592
 use sky130_fd_sc_hd__decap_8  FILLER_10_29
-timestamp 1
+timestamp 1779375505
 transform 1 0 3680 0 1 6528
 box -38 -48 774 592
 use sky130_fd_sc_hd__decap_3  FILLER_10_37
-timestamp 1
+timestamp 1779375505
 transform 1 0 4416 0 1 6528
 box -38 -48 314 592
 use sky130_fd_sc_hd__fill_1  FILLER_10_61
-timestamp 1
+timestamp 1779375505
 transform 1 0 6624 0 1 6528
 box -38 -48 130 592
 use sky130_fd_sc_hd__fill_1  FILLER_11_3
-timestamp 1
+timestamp 1779375505
 transform 1 0 1288 0 -1 7616
 box -38 -48 130 592
 use sky130_fd_sc_hd__decap_8  FILLER_11_33
-timestamp 1
+timestamp 1779375505
 transform 1 0 4048 0 -1 7616
 box -38 -48 774 592
 use sky130_fd_sc_hd__decap_3  FILLER_11_41
-timestamp 1
+timestamp 1779375505
 transform 1 0 4784 0 -1 7616
 box -38 -48 314 592
 use sky130_fd_sc_hd__decap_6  FILLER_11_50
-timestamp 1
+timestamp 1779375505
 transform 1 0 5612 0 -1 7616
 box -38 -48 590 592
 use sky130_fd_sc_hd__decap_4  FILLER_11_57
-timestamp 1
+timestamp 1779375505
 transform 1 0 6256 0 -1 7616
 box -38 -48 406 592
 use sky130_fd_sc_hd__fill_1  FILLER_11_61
-timestamp 1
+timestamp 1779375505
 transform 1 0 6624 0 -1 7616
 box -38 -48 130 592
 use sky130_fd_sc_hd__fill_2  FILLER_12_3
-timestamp 1
+timestamp 1779375505
 transform 1 0 1288 0 1 7616
 box -38 -48 222 592
 use sky130_fd_sc_hd__fill_2  FILLER_12_29
-timestamp 1
+timestamp 1779375505
 transform 1 0 3680 0 1 7616
 box -38 -48 222 592
 use sky130_fd_sc_hd__decap_3  FILLER_12_41
-timestamp 1
+timestamp 1779375505
 transform 1 0 4784 0 1 7616
 box -38 -48 314 592
 use sky130_ef_sc_hd__decap_12  FILLER_12_48
-timestamp 1636968456
+timestamp 1779375505
 transform 1 0 5428 0 1 7616
 box -38 -48 1142 592
 use sky130_fd_sc_hd__fill_2  FILLER_12_60
-timestamp 1
+timestamp 1779375505
 transform 1 0 6532 0 1 7616
 box -38 -48 222 592
 use sky130_ef_sc_hd__decap_12  FILLER_13_3
-timestamp 1636968456
+timestamp 1779375505
 transform 1 0 1288 0 -1 8704
 box -38 -48 1142 592
 use sky130_fd_sc_hd__fill_1  FILLER_13_15
-timestamp 1
+timestamp 1779375505
 transform 1 0 2392 0 -1 8704
 box -38 -48 130 592
 use sky130_fd_sc_hd__decap_3  FILLER_13_42
-timestamp 1
+timestamp 1779375505
 transform 1 0 4876 0 -1 8704
 box -38 -48 314 592
 use sky130_fd_sc_hd__decap_4  FILLER_13_57
-timestamp 1
+timestamp 1779375505
 transform 1 0 6256 0 -1 8704
 box -38 -48 406 592
 use sky130_fd_sc_hd__fill_1  FILLER_13_61
-timestamp 1
+timestamp 1779375505
 transform 1 0 6624 0 -1 8704
 box -38 -48 130 592
 use sky130_fd_sc_hd__decap_8  FILLER_14_3
-timestamp 1
+timestamp 1779375505
 transform 1 0 1288 0 1 8704
 box -38 -48 774 592
 use sky130_fd_sc_hd__fill_2  FILLER_14_20
-timestamp 1
+timestamp 1779375505
 transform 1 0 2852 0 1 8704
 box -38 -48 222 592
 use sky130_fd_sc_hd__fill_2  FILLER_14_37
-timestamp 1
+timestamp 1779375505
 transform 1 0 4416 0 1 8704
 box -38 -48 222 592
 use sky130_fd_sc_hd__decap_3  FILLER_14_59
-timestamp 1
+timestamp 1779375505
 transform 1 0 6440 0 1 8704
 box -38 -48 314 592
 use sky130_ef_sc_hd__decap_12  FILLER_15_3
-timestamp 1636968456
+timestamp 1779375505
 transform 1 0 1288 0 -1 9792
 box -38 -48 1142 592
 use sky130_fd_sc_hd__decap_3  FILLER_15_15
-timestamp 1
+timestamp 1779375505
 transform 1 0 2392 0 -1 9792
 box -38 -48 314 592
 use sky130_fd_sc_hd__fill_1  FILLER_15_55
-timestamp 1
+timestamp 1779375505
 transform 1 0 6072 0 -1 9792
 box -38 -48 130 592
 use sky130_fd_sc_hd__decap_4  FILLER_15_57
-timestamp 1
+timestamp 1779375505
 transform 1 0 6256 0 -1 9792
 box -38 -48 406 592
 use sky130_fd_sc_hd__fill_1  FILLER_15_61
-timestamp 1
+timestamp 1779375505
 transform 1 0 6624 0 -1 9792
 box -38 -48 130 592
 use sky130_ef_sc_hd__decap_12  FILLER_16_3
-timestamp 1636968456
+timestamp 1779375505
 transform 1 0 1288 0 1 9792
 box -38 -48 1142 592
 use sky130_ef_sc_hd__decap_12  FILLER_16_15
-timestamp 1636968456
+timestamp 1779375505
 transform 1 0 2392 0 1 9792
 box -38 -48 1142 592
 use sky130_fd_sc_hd__fill_1  FILLER_16_27
-timestamp 1
+timestamp 1779375505
 transform 1 0 3496 0 1 9792
 box -38 -48 130 592
 use sky130_fd_sc_hd__decap_8  FILLER_16_29
-timestamp 1
+timestamp 1779375505
 transform 1 0 3680 0 1 9792
 box -38 -48 774 592
 use sky130_fd_sc_hd__fill_2  FILLER_16_37
-timestamp 1
+timestamp 1779375505
 transform 1 0 4416 0 1 9792
 box -38 -48 222 592
 use sky130_fd_sc_hd__decap_3  FILLER_16_59
-timestamp 1
+timestamp 1779375505
 transform 1 0 6440 0 1 9792
 box -38 -48 314 592
 use sky130_fd_sc_hd__decap_6  FILLER_17_7
-timestamp 1
+timestamp 1779375505
 transform 1 0 1656 0 -1 10880
 box -38 -48 590 592
 use sky130_fd_sc_hd__decap_8  FILLER_17_30
-timestamp 1
+timestamp 1779375505
 transform 1 0 3772 0 -1 10880
 box -38 -48 774 592
 use sky130_fd_sc_hd__decap_3  FILLER_17_38
-timestamp 1
+timestamp 1779375505
 transform 1 0 4508 0 -1 10880
 box -38 -48 314 592
 use sky130_fd_sc_hd__decap_4  FILLER_17_57
-timestamp 1
+timestamp 1779375505
 transform 1 0 6256 0 -1 10880
 box -38 -48 406 592
 use sky130_fd_sc_hd__fill_1  FILLER_17_61
-timestamp 1
+timestamp 1779375505
 transform 1 0 6624 0 -1 10880
 box -38 -48 130 592
 use sky130_fd_sc_hd__fill_1  FILLER_18_3
-timestamp 1
+timestamp 1779375505
 transform 1 0 1288 0 1 10880
 box -38 -48 130 592
 use sky130_fd_sc_hd__decap_4  FILLER_18_24
-timestamp 1
+timestamp 1779375505
 transform 1 0 3220 0 1 10880
 box -38 -48 406 592
 use sky130_fd_sc_hd__decap_4  FILLER_18_58
-timestamp 1
+timestamp 1779375505
 transform 1 0 6348 0 1 10880
 box -38 -48 406 592
 use sky130_ef_sc_hd__decap_12  FILLER_19_23
-timestamp 1636968456
+timestamp 1779375505
 transform 1 0 3128 0 -1 11968
 box -38 -48 1142 592
 use sky130_fd_sc_hd__decap_6  FILLER_19_35
-timestamp 1
+timestamp 1779375505
 transform 1 0 4232 0 -1 11968
 box -38 -48 590 592
 use sky130_fd_sc_hd__fill_1  FILLER_19_41
-timestamp 1
+timestamp 1779375505
 transform 1 0 4784 0 -1 11968
 box -38 -48 130 592
 use sky130_fd_sc_hd__decap_4  FILLER_19_51
-timestamp 1
+timestamp 1779375505
 transform 1 0 5704 0 -1 11968
 box -38 -48 406 592
 use sky130_fd_sc_hd__fill_1  FILLER_19_55
-timestamp 1
+timestamp 1779375505
 transform 1 0 6072 0 -1 11968
 box -38 -48 130 592
 use sky130_fd_sc_hd__decap_4  FILLER_19_57
-timestamp 1
+timestamp 1779375505
 transform 1 0 6256 0 -1 11968
 box -38 -48 406 592
 use sky130_fd_sc_hd__fill_1  FILLER_19_61
-timestamp 1
+timestamp 1779375505
 transform 1 0 6624 0 -1 11968
 box -38 -48 130 592
 use sky130_fd_sc_hd__decap_6  FILLER_20_3
-timestamp 1
+timestamp 1779375505
 transform 1 0 1288 0 1 11968
 box -38 -48 590 592
 use sky130_fd_sc_hd__fill_2  FILLER_20_26
-timestamp 1
+timestamp 1779375505
 transform 1 0 3404 0 1 11968
 box -38 -48 222 592
 use sky130_fd_sc_hd__decap_3  FILLER_20_29
-timestamp 1
+timestamp 1779375505
 transform 1 0 3680 0 1 11968
 box -38 -48 314 592
 use sky130_fd_sc_hd__fill_2  FILLER_20_60
-timestamp 1
+timestamp 1779375505
 transform 1 0 6532 0 1 11968
 box -38 -48 222 592
 use sky130_fd_sc_hd__fill_2  FILLER_21_32
-timestamp 1
+timestamp 1779375505
 transform 1 0 3956 0 -1 13056
 box -38 -48 222 592
 use sky130_fd_sc_hd__fill_2  FILLER_21_54
-timestamp 1
+timestamp 1779375505
 transform 1 0 5980 0 -1 13056
 box -38 -48 222 592
 use sky130_fd_sc_hd__fill_1  FILLER_21_61
-timestamp 1
+timestamp 1779375505
 transform 1 0 6624 0 -1 13056
 box -38 -48 130 592
 use sky130_fd_sc_hd__decap_4  FILLER_22_3
-timestamp 1
+timestamp 1779375505
 transform 1 0 1288 0 1 13056
 box -38 -48 406 592
 use sky130_fd_sc_hd__fill_1  FILLER_22_7
-timestamp 1
+timestamp 1779375505
 transform 1 0 1656 0 1 13056
 box -38 -48 130 592
 use sky130_fd_sc_hd__fill_1  FILLER_22_38
-timestamp 1
+timestamp 1779375505
 transform 1 0 4508 0 1 13056
 box -38 -48 130 592
 use sky130_fd_sc_hd__decap_3  FILLER_22_59
-timestamp 1
+timestamp 1779375505
 transform 1 0 6440 0 1 13056
 box -38 -48 314 592
 use sky130_fd_sc_hd__decap_4  FILLER_23_7
-timestamp 1
+timestamp 1779375505
 transform 1 0 1656 0 -1 14144
 box -38 -48 406 592
 use sky130_fd_sc_hd__fill_1  FILLER_23_11
-timestamp 1
+timestamp 1779375505
 transform 1 0 2024 0 -1 14144
 box -38 -48 130 592
 use sky130_fd_sc_hd__fill_1  FILLER_23_21
-timestamp 1
+timestamp 1779375505
 transform 1 0 2944 0 -1 14144
 box -38 -48 130 592
 use sky130_fd_sc_hd__fill_1  FILLER_23_46
-timestamp 1
+timestamp 1779375505
 transform 1 0 5244 0 -1 14144
 box -38 -48 130 592
 use sky130_fd_sc_hd__fill_1  FILLER_23_61
-timestamp 1
+timestamp 1779375505
 transform 1 0 6624 0 -1 14144
 box -38 -48 130 592
 use sky130_fd_sc_hd__fill_1  FILLER_24_7
-timestamp 1
+timestamp 1779375505
 transform 1 0 1656 0 1 14144
 box -38 -48 130 592
 use sky130_fd_sc_hd__fill_1  FILLER_24_37
-timestamp 1
+timestamp 1779375505
 transform 1 0 4416 0 1 14144
 box -38 -48 130 592
 use sky130_fd_sc_hd__fill_2  FILLER_24_46
-timestamp 1
+timestamp 1779375505
 transform 1 0 5244 0 1 14144
 box -38 -48 222 592
 use sky130_fd_sc_hd__fill_1  FILLER_24_61
-timestamp 1
+timestamp 1779375505
 transform 1 0 6624 0 1 14144
 box -38 -48 130 592
-use sky130_fd_sc_hd__dlygate4sd3_1  hold1
-timestamp 1
+use sky130_fd_sc_hd__dlygate4sd3_1  hold1 $PDKPATH/libs.ref/sky130_fd_sc_hd/mag
+timestamp 1779375505
 transform 1 0 3680 0 1 2176
 box -38 -48 774 592
 use sky130_fd_sc_hd__dlygate4sd3_1  hold2
-timestamp 1
+timestamp 1779375505
 transform -1 0 5704 0 -1 4352
 box -38 -48 774 592
 use sky130_fd_sc_hd__dlygate4sd3_1  hold3
-timestamp 1
+timestamp 1779375505
 transform -1 0 6164 0 1 14144
 box -38 -48 774 592
 use sky130_fd_sc_hd__dlygate4sd3_1  hold4
-timestamp 1
+timestamp 1779375505
 transform -1 0 5244 0 1 14144
 box -38 -48 774 592
 use sky130_fd_sc_hd__dlygate4sd3_1  hold5
-timestamp 1
+timestamp 1779375505
 transform -1 0 4416 0 1 14144
 box -38 -48 774 592
 use sky130_fd_sc_hd__dlygate4sd3_1  hold6
-timestamp 1
+timestamp 1779375505
 transform -1 0 3404 0 1 11968
 box -38 -48 774 592
 use sky130_fd_sc_hd__dlygate4sd3_1  hold7
-timestamp 1
+timestamp 1779375505
 transform -1 0 3588 0 1 14144
 box -38 -48 774 592
 use sky130_fd_sc_hd__dlygate4sd3_1  hold8
-timestamp 1
+timestamp 1779375505
 transform 1 0 3956 0 1 11968
 box -38 -48 774 592
 use sky130_fd_sc_hd__dlygate4sd3_1  hold9
-timestamp 1
+timestamp 1779375505
 transform 1 0 2300 0 -1 4352
 box -38 -48 774 592
 use sky130_fd_sc_hd__dlygate4sd3_1  hold10
-timestamp 1
+timestamp 1779375505
 transform -1 0 3772 0 -1 10880
 box -38 -48 774 592
 use sky130_fd_sc_hd__dlygate4sd3_1  hold11
-timestamp 1
+timestamp 1779375505
 transform -1 0 6164 0 -1 10880
 box -38 -48 774 592
-use sky130_fd_sc_hd__clkbuf_2  input1
-timestamp 1
+use sky130_fd_sc_hd__clkbuf_2  input1 $PDKPATH/libs.ref/sky130_fd_sc_hd/mag
+timestamp 1779375505
 transform 1 0 1288 0 -1 10880
 box -38 -48 406 592
-use sky130_fd_sc_hd__dlymetal6s2s_1  input2
-timestamp 1
+use sky130_fd_sc_hd__dlymetal6s2s_1  input2 $PDKPATH/libs.ref/sky130_fd_sc_hd/mag
+timestamp 1779375505
 transform 1 0 1288 0 -1 5440
 box -38 -48 958 592
-use sky130_fd_sc_hd__buf_1  input3
-timestamp 1
+use sky130_fd_sc_hd__buf_1  input3 $PDKPATH/libs.ref/sky130_fd_sc_hd/mag
+timestamp 1779375505
 transform 1 0 1288 0 1 6528
 box -38 -48 314 592
 use sky130_fd_sc_hd__buf_2  output4
-timestamp 1
+timestamp 1779375505
 transform -1 0 1656 0 1 14144
 box -38 -48 406 592
 use sky130_fd_sc_hd__buf_2  output5
-timestamp 1
+timestamp 1779375505
 transform -1 0 2116 0 1 14144
 box -38 -48 406 592
 use sky130_fd_sc_hd__buf_2  output6
-timestamp 1
+timestamp 1779375505
 transform -1 0 2484 0 1 14144
 box -38 -48 406 592
 use sky130_fd_sc_hd__buf_2  output7
-timestamp 1
+timestamp 1779375505
 transform 1 0 2484 0 1 14144
 box -38 -48 406 592
 use sky130_fd_sc_hd__buf_2  output8
-timestamp 1
+timestamp 1779375505
 transform 1 0 4876 0 -1 14144
 box -38 -48 406 592
 use sky130_fd_sc_hd__buf_2  output9
-timestamp 1
+timestamp 1779375505
 transform 1 0 6256 0 1 14144
 box -38 -48 406 592
 use sky130_fd_sc_hd__buf_2  output10
-timestamp 1
+timestamp 1779375505
 transform 1 0 6256 0 -1 13056
 box -38 -48 406 592
 use sky130_fd_sc_hd__buf_2  output11
-timestamp 1
+timestamp 1779375505
 transform 1 0 6256 0 -1 14144
 box -38 -48 406 592
 use sky130_fd_sc_hd__buf_2  output12
-timestamp 1
+timestamp 1779375505
 transform -1 0 1656 0 -1 14144
 box -38 -48 406 592
 use sky130_fd_sc_hd__decap_3  PHY_EDGE_ROW_0_Left_25
-timestamp 1
+timestamp 1779375505
 transform 1 0 1012 0 1 1088
 box -38 -48 314 592
 use sky130_fd_sc_hd__decap_3  PHY_EDGE_ROW_0_Right_0
-timestamp 1
+timestamp 1779375505
 transform -1 0 6992 0 1 1088
 box -38 -48 314 592
 use sky130_fd_sc_hd__decap_3  PHY_EDGE_ROW_1_Left_26
-timestamp 1
+timestamp 1779375505
 transform 1 0 1012 0 -1 2176
 box -38 -48 314 592
 use sky130_fd_sc_hd__decap_3  PHY_EDGE_ROW_1_Right_1
-timestamp 1
+timestamp 1779375505
 transform -1 0 6992 0 -1 2176
 box -38 -48 314 592
 use sky130_fd_sc_hd__decap_3  PHY_EDGE_ROW_2_Left_27
-timestamp 1
+timestamp 1779375505
 transform 1 0 1012 0 1 2176
 box -38 -48 314 592
 use sky130_fd_sc_hd__decap_3  PHY_EDGE_ROW_2_Right_2
-timestamp 1
+timestamp 1779375505
 transform -1 0 6992 0 1 2176
 box -38 -48 314 592
 use sky130_fd_sc_hd__decap_3  PHY_EDGE_ROW_3_Left_28
-timestamp 1
+timestamp 1779375505
 transform 1 0 1012 0 -1 3264
 box -38 -48 314 592
 use sky130_fd_sc_hd__decap_3  PHY_EDGE_ROW_3_Right_3
-timestamp 1
+timestamp 1779375505
 transform -1 0 6992 0 -1 3264
 box -38 -48 314 592
 use sky130_fd_sc_hd__decap_3  PHY_EDGE_ROW_4_Left_29
-timestamp 1
+timestamp 1779375505
 transform 1 0 1012 0 1 3264
 box -38 -48 314 592
 use sky130_fd_sc_hd__decap_3  PHY_EDGE_ROW_4_Right_4
-timestamp 1
+timestamp 1779375505
 transform -1 0 6992 0 1 3264
 box -38 -48 314 592
 use sky130_fd_sc_hd__decap_3  PHY_EDGE_ROW_5_Left_30
-timestamp 1
+timestamp 1779375505
 transform 1 0 1012 0 -1 4352
 box -38 -48 314 592
 use sky130_fd_sc_hd__decap_3  PHY_EDGE_ROW_5_Right_5
-timestamp 1
+timestamp 1779375505
 transform -1 0 6992 0 -1 4352
 box -38 -48 314 592
 use sky130_fd_sc_hd__decap_3  PHY_EDGE_ROW_6_Left_31
-timestamp 1
+timestamp 1779375505
 transform 1 0 1012 0 1 4352
 box -38 -48 314 592
 use sky130_fd_sc_hd__decap_3  PHY_EDGE_ROW_6_Right_6
-timestamp 1
+timestamp 1779375505
 transform -1 0 6992 0 1 4352
 box -38 -48 314 592
 use sky130_fd_sc_hd__decap_3  PHY_EDGE_ROW_7_Left_32
-timestamp 1
+timestamp 1779375505
 transform 1 0 1012 0 -1 5440
 box -38 -48 314 592
 use sky130_fd_sc_hd__decap_3  PHY_EDGE_ROW_7_Right_7
-timestamp 1
+timestamp 1779375505
 transform -1 0 6992 0 -1 5440
 box -38 -48 314 592
 use sky130_fd_sc_hd__decap_3  PHY_EDGE_ROW_8_Left_33
-timestamp 1
+timestamp 1779375505
 transform 1 0 1012 0 1 5440
 box -38 -48 314 592
 use sky130_fd_sc_hd__decap_3  PHY_EDGE_ROW_8_Right_8
-timestamp 1
+timestamp 1779375505
 transform -1 0 6992 0 1 5440
 box -38 -48 314 592
 use sky130_fd_sc_hd__decap_3  PHY_EDGE_ROW_9_Left_34
-timestamp 1
+timestamp 1779375505
 transform 1 0 1012 0 -1 6528
 box -38 -48 314 592
 use sky130_fd_sc_hd__decap_3  PHY_EDGE_ROW_9_Right_9
-timestamp 1
+timestamp 1779375505
 transform -1 0 6992 0 -1 6528
 box -38 -48 314 592
 use sky130_fd_sc_hd__decap_3  PHY_EDGE_ROW_10_Left_35
-timestamp 1
+timestamp 1779375505
 transform 1 0 1012 0 1 6528
 box -38 -48 314 592
 use sky130_fd_sc_hd__decap_3  PHY_EDGE_ROW_10_Right_10
-timestamp 1
+timestamp 1779375505
 transform -1 0 6992 0 1 6528
 box -38 -48 314 592
 use sky130_fd_sc_hd__decap_3  PHY_EDGE_ROW_11_Left_36
-timestamp 1
+timestamp 1779375505
 transform 1 0 1012 0 -1 7616
 box -38 -48 314 592
 use sky130_fd_sc_hd__decap_3  PHY_EDGE_ROW_11_Right_11
-timestamp 1
+timestamp 1779375505
 transform -1 0 6992 0 -1 7616
 box -38 -48 314 592
 use sky130_fd_sc_hd__decap_3  PHY_EDGE_ROW_12_Left_37
-timestamp 1
+timestamp 1779375505
 transform 1 0 1012 0 1 7616
 box -38 -48 314 592
 use sky130_fd_sc_hd__decap_3  PHY_EDGE_ROW_12_Right_12
-timestamp 1
+timestamp 1779375505
 transform -1 0 6992 0 1 7616
 box -38 -48 314 592
 use sky130_fd_sc_hd__decap_3  PHY_EDGE_ROW_13_Left_38
-timestamp 1
+timestamp 1779375505
 transform 1 0 1012 0 -1 8704
 box -38 -48 314 592
 use sky130_fd_sc_hd__decap_3  PHY_EDGE_ROW_13_Right_13
-timestamp 1
+timestamp 1779375505
 transform -1 0 6992 0 -1 8704
 box -38 -48 314 592
 use sky130_fd_sc_hd__decap_3  PHY_EDGE_ROW_14_Left_39
-timestamp 1
+timestamp 1779375505
 transform 1 0 1012 0 1 8704
 box -38 -48 314 592
 use sky130_fd_sc_hd__decap_3  PHY_EDGE_ROW_14_Right_14
-timestamp 1
+timestamp 1779375505
 transform -1 0 6992 0 1 8704
 box -38 -48 314 592
 use sky130_fd_sc_hd__decap_3  PHY_EDGE_ROW_15_Left_40
-timestamp 1
+timestamp 1779375505
 transform 1 0 1012 0 -1 9792
 box -38 -48 314 592
 use sky130_fd_sc_hd__decap_3  PHY_EDGE_ROW_15_Right_15
-timestamp 1
+timestamp 1779375505
 transform -1 0 6992 0 -1 9792
 box -38 -48 314 592
 use sky130_fd_sc_hd__decap_3  PHY_EDGE_ROW_16_Left_41
-timestamp 1
+timestamp 1779375505
 transform 1 0 1012 0 1 9792
 box -38 -48 314 592
 use sky130_fd_sc_hd__decap_3  PHY_EDGE_ROW_16_Right_16
-timestamp 1
+timestamp 1779375505
 transform -1 0 6992 0 1 9792
 box -38 -48 314 592
 use sky130_fd_sc_hd__decap_3  PHY_EDGE_ROW_17_Left_42
-timestamp 1
+timestamp 1779375505
 transform 1 0 1012 0 -1 10880
 box -38 -48 314 592
 use sky130_fd_sc_hd__decap_3  PHY_EDGE_ROW_17_Right_17
-timestamp 1
+timestamp 1779375505
 transform -1 0 6992 0 -1 10880
 box -38 -48 314 592
 use sky130_fd_sc_hd__decap_3  PHY_EDGE_ROW_18_Left_43
-timestamp 1
+timestamp 1779375505
 transform 1 0 1012 0 1 10880
 box -38 -48 314 592
 use sky130_fd_sc_hd__decap_3  PHY_EDGE_ROW_18_Right_18
-timestamp 1
+timestamp 1779375505
 transform -1 0 6992 0 1 10880
 box -38 -48 314 592
 use sky130_fd_sc_hd__decap_3  PHY_EDGE_ROW_19_Left_44
-timestamp 1
+timestamp 1779375505
 transform 1 0 1012 0 -1 11968
 box -38 -48 314 592
 use sky130_fd_sc_hd__decap_3  PHY_EDGE_ROW_19_Right_19
-timestamp 1
+timestamp 1779375505
 transform -1 0 6992 0 -1 11968
 box -38 -48 314 592
 use sky130_fd_sc_hd__decap_3  PHY_EDGE_ROW_20_Left_45
-timestamp 1
+timestamp 1779375505
 transform 1 0 1012 0 1 11968
 box -38 -48 314 592
 use sky130_fd_sc_hd__decap_3  PHY_EDGE_ROW_20_Right_20
-timestamp 1
+timestamp 1779375505
 transform -1 0 6992 0 1 11968
 box -38 -48 314 592
 use sky130_fd_sc_hd__decap_3  PHY_EDGE_ROW_21_Left_46
-timestamp 1
+timestamp 1779375505
 transform 1 0 1012 0 -1 13056
 box -38 -48 314 592
 use sky130_fd_sc_hd__decap_3  PHY_EDGE_ROW_21_Right_21
-timestamp 1
+timestamp 1779375505
 transform -1 0 6992 0 -1 13056
 box -38 -48 314 592
 use sky130_fd_sc_hd__decap_3  PHY_EDGE_ROW_22_Left_47
-timestamp 1
+timestamp 1779375505
 transform 1 0 1012 0 1 13056
 box -38 -48 314 592
 use sky130_fd_sc_hd__decap_3  PHY_EDGE_ROW_22_Right_22
-timestamp 1
+timestamp 1779375505
 transform -1 0 6992 0 1 13056
 box -38 -48 314 592
 use sky130_fd_sc_hd__decap_3  PHY_EDGE_ROW_23_Left_48
-timestamp 1
+timestamp 1779375505
 transform 1 0 1012 0 -1 14144
 box -38 -48 314 592
 use sky130_fd_sc_hd__decap_3  PHY_EDGE_ROW_23_Right_23
-timestamp 1
+timestamp 1779375505
 transform -1 0 6992 0 -1 14144
 box -38 -48 314 592
 use sky130_fd_sc_hd__decap_3  PHY_EDGE_ROW_24_Left_49
-timestamp 1
+timestamp 1779375505
 transform 1 0 1012 0 1 14144
 box -38 -48 314 592
 use sky130_fd_sc_hd__decap_3  PHY_EDGE_ROW_24_Right_24
-timestamp 1
+timestamp 1779375505
 transform -1 0 6992 0 1 14144
 box -38 -48 314 592
-use sky130_fd_sc_hd__tapvpwrvgnd_1  TAP_TAPCELL_ROW_0_50
-timestamp 1
+use sky130_fd_sc_hd__tapvpwrvgnd_1  TAP_TAPCELL_ROW_0_50 $PDKPATH/libs.ref/sky130_fd_sc_hd/mag
+timestamp 1779375505
 transform 1 0 3588 0 1 1088
 box -38 -48 130 592
 use sky130_fd_sc_hd__tapvpwrvgnd_1  TAP_TAPCELL_ROW_0_51
-timestamp 1
+timestamp 1779375505
 transform 1 0 6164 0 1 1088
 box -38 -48 130 592
 use sky130_fd_sc_hd__tapvpwrvgnd_1  TAP_TAPCELL_ROW_1_52
-timestamp 1
+timestamp 1779375505
 transform 1 0 6164 0 -1 2176
 box -38 -48 130 592
 use sky130_fd_sc_hd__tapvpwrvgnd_1  TAP_TAPCELL_ROW_2_53
-timestamp 1
+timestamp 1779375505
 transform 1 0 3588 0 1 2176
 box -38 -48 130 592
 use sky130_fd_sc_hd__tapvpwrvgnd_1  TAP_TAPCELL_ROW_3_54
-timestamp 1
+timestamp 1779375505
 transform 1 0 6164 0 -1 3264
 box -38 -48 130 592
 use sky130_fd_sc_hd__tapvpwrvgnd_1  TAP_TAPCELL_ROW_4_55
-timestamp 1
+timestamp 1779375505
 transform 1 0 3588 0 1 3264
 box -38 -48 130 592
 use sky130_fd_sc_hd__tapvpwrvgnd_1  TAP_TAPCELL_ROW_5_56
-timestamp 1
+timestamp 1779375505
 transform 1 0 6164 0 -1 4352
 box -38 -48 130 592
 use sky130_fd_sc_hd__tapvpwrvgnd_1  TAP_TAPCELL_ROW_6_57
-timestamp 1
+timestamp 1779375505
 transform 1 0 3588 0 1 4352
 box -38 -48 130 592
 use sky130_fd_sc_hd__tapvpwrvgnd_1  TAP_TAPCELL_ROW_7_58
-timestamp 1
+timestamp 1779375505
 transform 1 0 6164 0 -1 5440
 box -38 -48 130 592
 use sky130_fd_sc_hd__tapvpwrvgnd_1  TAP_TAPCELL_ROW_8_59
-timestamp 1
+timestamp 1779375505
 transform 1 0 3588 0 1 5440
 box -38 -48 130 592
 use sky130_fd_sc_hd__tapvpwrvgnd_1  TAP_TAPCELL_ROW_9_60
-timestamp 1
+timestamp 1779375505
 transform 1 0 6164 0 -1 6528
 box -38 -48 130 592
 use sky130_fd_sc_hd__tapvpwrvgnd_1  TAP_TAPCELL_ROW_10_61
-timestamp 1
+timestamp 1779375505
 transform 1 0 3588 0 1 6528
 box -38 -48 130 592
 use sky130_fd_sc_hd__tapvpwrvgnd_1  TAP_TAPCELL_ROW_11_62
-timestamp 1
+timestamp 1779375505
 transform 1 0 6164 0 -1 7616
 box -38 -48 130 592
 use sky130_fd_sc_hd__tapvpwrvgnd_1  TAP_TAPCELL_ROW_12_63
-timestamp 1
+timestamp 1779375505
 transform 1 0 3588 0 1 7616
 box -38 -48 130 592
 use sky130_fd_sc_hd__tapvpwrvgnd_1  TAP_TAPCELL_ROW_13_64
-timestamp 1
+timestamp 1779375505
 transform 1 0 6164 0 -1 8704
 box -38 -48 130 592
 use sky130_fd_sc_hd__tapvpwrvgnd_1  TAP_TAPCELL_ROW_14_65
-timestamp 1
+timestamp 1779375505
 transform 1 0 3588 0 1 8704
 box -38 -48 130 592
 use sky130_fd_sc_hd__tapvpwrvgnd_1  TAP_TAPCELL_ROW_15_66
-timestamp 1
+timestamp 1779375505
 transform 1 0 6164 0 -1 9792
 box -38 -48 130 592
 use sky130_fd_sc_hd__tapvpwrvgnd_1  TAP_TAPCELL_ROW_16_67
-timestamp 1
+timestamp 1779375505
 transform 1 0 3588 0 1 9792
 box -38 -48 130 592
 use sky130_fd_sc_hd__tapvpwrvgnd_1  TAP_TAPCELL_ROW_17_68
-timestamp 1
+timestamp 1779375505
 transform 1 0 6164 0 -1 10880
 box -38 -48 130 592
 use sky130_fd_sc_hd__tapvpwrvgnd_1  TAP_TAPCELL_ROW_18_69
-timestamp 1
+timestamp 1779375505
 transform 1 0 3588 0 1 10880
 box -38 -48 130 592
 use sky130_fd_sc_hd__tapvpwrvgnd_1  TAP_TAPCELL_ROW_19_70
-timestamp 1
+timestamp 1779375505
 transform 1 0 6164 0 -1 11968
 box -38 -48 130 592
 use sky130_fd_sc_hd__tapvpwrvgnd_1  TAP_TAPCELL_ROW_20_71
-timestamp 1
+timestamp 1779375505
 transform 1 0 3588 0 1 11968
 box -38 -48 130 592
 use sky130_fd_sc_hd__tapvpwrvgnd_1  TAP_TAPCELL_ROW_21_72
-timestamp 1
+timestamp 1779375505
 transform 1 0 6164 0 -1 13056
 box -38 -48 130 592
 use sky130_fd_sc_hd__tapvpwrvgnd_1  TAP_TAPCELL_ROW_22_73
-timestamp 1
+timestamp 1779375505
 transform 1 0 3588 0 1 13056
 box -38 -48 130 592
 use sky130_fd_sc_hd__tapvpwrvgnd_1  TAP_TAPCELL_ROW_23_74
-timestamp 1
+timestamp 1779375505
 transform 1 0 6164 0 -1 14144
 box -38 -48 130 592
 use sky130_fd_sc_hd__tapvpwrvgnd_1  TAP_TAPCELL_ROW_24_75
-timestamp 1
+timestamp 1779375505
 transform 1 0 3588 0 1 14144
 box -38 -48 130 592
 use sky130_fd_sc_hd__tapvpwrvgnd_1  TAP_TAPCELL_ROW_24_76
-timestamp 1
+timestamp 1779375505
 transform 1 0 6164 0 1 14144
 box -38 -48 130 592
 << labels >>

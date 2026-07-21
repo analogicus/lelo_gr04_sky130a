@@ -1,11 +1,14 @@
 magic
 tech sky130A
 magscale 1 2
-timestamp 1784649317
+timestamp 1784650612
 << locali >>
 rect 9236 21864 28826 21924
 rect 28766 21490 28826 21864
+rect 25808 21430 27394 21444
 rect 28766 21430 29080 21490
+rect 25808 21346 27832 21430
+rect 27336 21342 27832 21346
 rect 28848 20738 28924 20772
 rect 28848 20690 28860 20738
 rect 28908 20690 28924 20738
@@ -516,12 +519,20 @@ rect 8894 22106 8954 22304
 rect 9446 22108 9506 22304
 rect 9446 22046 9506 22048
 rect 9998 22104 10058 22304
-rect 6134 21986 10064 22046
-rect 8448 21785 8508 21986
-rect 8445 21784 8511 21785
-rect 8445 21720 8446 21784
+rect 6134 21986 8010 22046
+rect 8140 21986 10064 22046
+rect 7904 21944 7964 21986
+rect 7904 21870 7964 21884
+rect 8198 21952 8258 21986
+rect 8198 21870 8258 21892
+rect 8384 21870 8510 21876
+rect 7898 21810 8510 21870
+rect 8384 21785 8510 21810
+rect 8384 21784 8511 21785
+rect 8384 21720 8446 21784
 rect 8510 21720 8511 21784
-rect 8445 21719 8511 21720
+rect 8384 21719 8511 21720
+rect 8384 21700 8510 21719
 rect 7787 20578 7853 20579
 rect 7787 20514 7788 20578
 rect 7852 20514 7853 20578
@@ -729,8 +740,10 @@ rect 8342 22050 8402 22110
 rect 8894 22046 8954 22106
 rect 9446 22048 9506 22108
 rect 9998 22046 10058 22104
+rect 7904 21884 7964 21944
+rect 8198 21892 8258 21952
 use JNWTR_ORX1_CV  JNWTR_ORX1_CV_0 JNW_TR_SKY130A
-timestamp 1784647331
+timestamp 1784650441
 transform 1 0 27850 0 1 20020
 box -150 -120 2130 920
 use JNWTR_TAPCELLB_CV  JNWTR_TAPCELLB_CV_0 JNW_TR_SKY130A
@@ -742,11 +755,11 @@ timestamp 1784647331
 transform 1 0 27850 0 1 21220
 box -150 -120 2130 440
 use LELO_GR04  LELO_GR04_0
-timestamp 1784647413
+timestamp 1784650441
 transform 1 0 1100 0 1 1200
 box -6 0 30018 19000
 use osc_measure  osc_measure_0
-timestamp 1784647331
+timestamp 1784650441
 transform 1 0 22800 0 1 2160
 box 0 1040 7030 16000
 use sky130_fd_pr__diode_pw2nd_05v5_QK8PWZ  sky130_fd_pr__diode_pw2nd_05v5_QK8PWZ_0
@@ -763,21 +776,21 @@ transform 1 0 27263 0 1 21555
 box -183 -183 183 183
 << labels >>
 flabel metal4 s 6686 22104 6746 22304 0 FreeSans 480 90 0 0 uio_oe[6]
-port 0 nsew signal output
-flabel metal4 s 6134 22104 6194 22304 0 FreeSans 480 90 0 0 uio_oe[7]
-port 1 nsew signal output
-flabel metal4 s 7238 22104 7298 22304 0 FreeSans 480 90 0 0 uio_oe[5]
-port 2 nsew signal output
-flabel metal4 s 7790 22104 7850 22304 0 FreeSans 480 90 0 0 uio_oe[4]
-port 3 nsew signal output
-flabel metal4 s 8342 22104 8402 22304 0 FreeSans 480 90 0 0 uio_oe[3]
-port 4 nsew signal output
-flabel metal4 s 8894 22104 8954 22304 0 FreeSans 480 90 0 0 uio_oe[2]
-port 5 nsew signal output
-flabel metal4 s 9446 22104 9506 22304 0 FreeSans 480 90 0 0 uio_oe[1]
 port 6 nsew signal output
-flabel metal4 s 9998 22104 10058 22304 0 FreeSans 480 90 0 0 uio_oe[0]
+flabel metal4 s 6134 22104 6194 22304 0 FreeSans 480 90 0 0 uio_oe[7]
 port 7 nsew signal output
+flabel metal4 s 7238 22104 7298 22304 0 FreeSans 480 90 0 0 uio_oe[5]
+port 5 nsew signal output
+flabel metal4 s 7790 22104 7850 22304 0 FreeSans 480 90 0 0 uio_oe[4]
+port 4 nsew signal output
+flabel metal4 s 8342 22104 8402 22304 0 FreeSans 480 90 0 0 uio_oe[3]
+port 3 nsew signal output
+flabel metal4 s 8894 22104 8954 22304 0 FreeSans 480 90 0 0 uio_oe[2]
+port 2 nsew signal output
+flabel metal4 s 9446 22104 9506 22304 0 FreeSans 480 90 0 0 uio_oe[1]
+port 1 nsew signal output
+flabel metal4 s 9998 22104 10058 22304 0 FreeSans 480 90 0 0 uio_oe[0]
+port 0 nsew signal output
 flabel metal4 s 10550 22104 10610 22304 0 FreeSans 480 90 0 0 uio_out[7]
 port 8 nsew signal output
 flabel metal4 s 11102 22104 11162 22304 0 FreeSans 480 90 0 0 uio_out[6]
@@ -853,8 +866,10 @@ port 43 nsew power bidirectional
 flabel metal4 s 29318 22104 29378 22304 0 FreeSans 480 90 0 0 ena
 port 26 nsew signal input
 flabel locali 28550 21864 28564 21868 0 FreeSans 800 0 0 0 TIE_H
-flabel metal4 8448 21784 8508 22046 0 FreeSans 320 0 0 0 TIE_H
+flabel metal4 8448 21784 8508 21870 0 FreeSans 320 0 0 0 TIE_H
 flabel metal1 28854 20178 28914 20690 0 FreeSans 320 0 0 0 PWRUP_INT
+flabel metal4 8140 21986 10064 22046 0 FreeSans 320 0 0 0 TIE_H_1
+flabel metal4 6134 21986 8010 22046 0 FreeSans 320 0 0 0 TIE_H_2
 << properties >>
 string FIXED_BBOX 0 0 32200 22304
 << end >>

@@ -1,7 +1,7 @@
 magic
 tech sky130A
 magscale 1 2
-timestamp 1784647331
+timestamp 1784650441
 << locali >>
 rect 0 5990 14900 6200
 rect 0 5810 4978 5990
@@ -230,7 +230,7 @@ timestamp 1740610800
 transform 1 0 5984 0 1 5188
 box -184 -128 1848 608
 use LELO_GR04_BG_BJT  xB ../LELO_GR04_SKY130A
-timestamp 1784647331
+timestamp 1784650441
 transform 1 0 -3 0 1 397
 box 3 3 4397 4397
 use JNWTR_RPPO4  xC ../JNW_TR_SKY130A

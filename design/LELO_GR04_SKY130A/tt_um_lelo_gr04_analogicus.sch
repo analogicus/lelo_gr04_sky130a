@@ -11,8 +11,6 @@ N -40 -520 70 -520 {lab=VDPWR}
 N -40 -450 -40 -420 {lab=VGND}
 N -40 -420 70 -420 {lab=VGND}
 N 110 -470 190 -470 {lab=TIE_H}
-N 250 -470 300 -470 {lab=uio_oe[7:0]}
-N 300 -470 370 -470 {lab=uio_oe[7:0]}
 N 310 -210 380 -210 {lab=uo_out[0]}
 N 130 -210 180 -210 {lab=uo_out[0]}
 N -220 -250 -170 -250 {lab=VDPWR}
@@ -27,18 +25,24 @@ N 300 -690 300 -590 {lab=uio_out[7:0]}
 N 300 -590 360 -590 {lab=uio_out[7:0]}
 N -390 -150 -340 -150 {lab=VGND}
 N -290 -190 -170 -190 {lab=PWRUP_INT}
-N -450 -180 -380 -180 {lab=uo_out[1]}
+N -450 -180 -380 -180 {lab=ui_in[1]}
 N -330 -380 -330 -350 {lab=VGND}
 N -330 -350 -280 -350 {lab=VGND}
 N -330 -480 -330 -440 {lab=ui_in[0],ui_in[1],rst_n}
 N -330 -480 -250 -480 {lab=ui_in[0],ui_in[1],rst_n}
+N 320 -510 400 -510 {lab=uio_oe[3:0]}
+N 320 -420 400 -420 {lab=uio_oe[7:4]}
+N 250 -420 260 -420 {lab=#net1}
+N 250 -510 260 -510 {lab=TIE_H_1}
+N 190 -470 190 -420 {lab=TIE_H}
+N 190 -510 190 -470 {lab=TIE_H}
 C {devices/opin.sym} 370 -720 0 0 {name=p4 lab=uo_out[7:0]}
 C {devices/opin.sym} 360 -590 0 0 {name=p6 lab=uio_out[7:0]}
 C {JNW_TR_SKY130A/JNWTR_TAPCELLB_CV.sym} -40 -470 0 0 {name=x8 }
 C {JNW_TR_SKY130A/JNWTR_TIEH_CV.sym} 70 -430 0 0 {name=x9 }
 C {devices/lab_wire.sym} 70 -550 0 0 {name=p30 sig_type=std_logic lab=VDPWR}
 C {devices/lab_wire.sym} 70 -400 0 0 {name=p31 sig_type=std_logic lab=VGND}
-C {sky130_fd_pr/res_generic_m4.sym} 220 -470 1 0 {name=R1[7:0]
+C {sky130_fd_pr/res_generic_m4.sym} 290 -420 1 0 {name=R1[3:0]
 W=0.3
 L=0.3
 model=res_generic_m4
@@ -78,3 +82,22 @@ spiceprefix=X
 }
 C {devices/lab_wire.sym} -280 -350 0 0 {name=p28 sig_type=std_logic lab=VGND}
 C {devices/lab_wire.sym} -300 -480 0 1 {name=p29 sig_type=std_logic lab=ui_in[0],ui_in[1],rst_n}
+C {sky130_fd_pr/res_generic_m4.sym} 290 -510 1 0 {name=R2[3:0]
+W=0.3
+L=0.3
+model=res_generic_m4
+mult=1}
+C {devices/lab_wire.sym} 390 -510 0 0 {name=p24 sig_type=std_logic lab=uio_oe[3:0]}
+C {devices/lab_wire.sym} 390 -420 0 0 {name=p26 sig_type=std_logic lab=uio_oe[7:4]}
+C {sky130_fd_pr/res_generic_m4.sym} 220 -510 1 0 {name=R3
+W=0.3
+L=0.3
+model=res_generic_m4
+mult=1}
+C {devices/lab_wire.sym} 250 -510 0 0 {name=p27 sig_type=std_logic lab=TIE_H_1}
+C {sky130_fd_pr/res_generic_m4.sym} 220 -420 1 0 {name=R1
+W=0.3
+L=0.3
+model=res_generic_m4
+mult=1}
+C {devices/lab_wire.sym} 250 -420 0 0 {name=p33 sig_type=std_logic lab=TIE_H_2}

@@ -6,38 +6,9 @@
 [![LVS_TT](../../actions/workflows/lvs_tt.yaml/badge.svg)](../../actions/workflows/lvs_tt.yaml)
 [![GDS_TT](../../actions/workflows/gds_tt.yaml/badge.svg)](../../actions/workflows/gds_tt.yaml)
 
-## Table of Contents
-- [Who](#who)
-- [Why](#why)
-- [How](#how)
-  - [Bandgap circuit](#bandgap-circuit)
-    - [Mini Theory](#mini-theory)
-    - [Design Parameters and Values](#design-parameters-and-values)
-    - [MOSFET Configurations & Sizing](#mosfet-configurations--sizing)
-    - [Result](#result)
-  - [Oscillator](#oscillator)
-    - [Theory](#theory)
-    - [Implementation](#implementation)
-    - [Result](#result-1)
-  - [Digital counter](#digital-counter)
-    - [Theory](#theory-1)
-    - [Testbench](#testbench)
-  - [Layout](#layout)
-    - [Analog](#analog)
-    - [Digital](#digital)
-    - [TinyTapeout block](#tinytapeout-block)
-- [What](#what)
-- [Signal interface](#signal-interface)
-- [Key parameters](#key-parameters)
 
 # Who
-Wulff
-
-Nick
-
-Quannham
-
-Raquel
+Nick, Quannham, Raquel
 
 # Why
 
@@ -47,11 +18,7 @@ To generate a **PTAT (Proportional To Absolute Temperature)** current and a **CT
 
 ## Bandgap circuit
 
-### Mini Theory
-
-The design is according to [Milestone 1](https://analogicus.com/aic2026/the_project#milestone-1-the-bandgap) of the project:
-
-<img src="./assets/l03_ptat.svg" alt="Bandgap" width="200"/>
+The design is according to [Milestone 1](https://analogicus.com/aic2026/the_project#milestone-1-the-bandgap) of the project.
 
 The two diodes carry the same current $I_D$, forced by the operational amplifier, so: 
 
@@ -75,16 +42,16 @@ Since we want a **temperature sensor** instead of a stable reference, we measure
 
 ### Design Parameters and Values
 
-| Parameter | Specification / Target | Notes |
-| :--- | :--- | :--- |
-| **Diode Resistor ($R_{\text{diode}}$)** | $\approx 30\text{ k}\Omega$ | Using RPPO4 |
-| **p-n junction ratio** | 8 | Diode-connected BJTs  |
-| **IPTAT @ 25C** | $\approx 1.78\mu A$ | |
-| **Input MOSFET Pair** | 5F0 | Differential pair |
-| **Tail Resistor ($R_{\text{tail}}$)** | RPPO2 | |
-| **Bias Current ($I_D$)** | $1.8\mu\text{A} \to 7\mu\text{A}$ | Target: $\approx 5\mu\text{A}$ |
-| **Settling time constant ($\tau$)** | $0.2\mu\text{s}$ | $\tau = R_{\text{out}}C_C$ |
-| **Compensation ($C_C$)** | $\approx 0.1\text{ pF}$ | Given $R_{\text{out}} \approx 2\text{ M}\Omega$ |
+| Parameter                               | Specification / Target            | Notes                                           |
+|:----------------------------------------|:----------------------------------|:------------------------------------------------|
+| **Diode Resistor ($R_{\text{diode}}$)** | $\approx 30\text{ k}\Omega$       | Using RPPO4                                     |
+| **p-n junction ratio**                  | 8                                 | Diode-connected BJTs                            |
+| **IPTAT @ 25C**                         | $\approx 1.78\mu A$               |                                                 |
+| **Input MOSFET Pair**                   | 5F0                               | Differential pair                               |
+| **Tail Resistor ($R_{\text{tail}}$)**   | RPPO2                             |                                                 |
+| **Bias Current ($I_D$)**                | $1.8\mu\text{A} \to 7\mu\text{A}$ | Target: $\approx 5\mu\text{A}$                  |
+| **Settling time constant ($\tau$)**     | $0.2\mu\text{s}$                  | $\tau = R_{\text{out}}C_C$                      |
+| **Compensation ($C_C$)**                | $\approx 0.1\text{ pF}$           | Given $R_{\text{out}} \approx 2\text{ M}\Omega$ |
 
 ---
 
@@ -202,25 +169,25 @@ The oscillator currently uses a second comparator to compare capacitor voltage w
 
 ### Result
 
-The following are the plots of capacitor voltage, comparator output, and oscillator output at different temperature corners. Process and voltage are typical.
+The plot of oscillation frequency vs. temperature at typical process and voltage
+is below. The scaled curve is the expected curve scaled (calibrated) to the
+measurement at 25C. The temperature error predicted by this curve is in the
+second plot.
 
-![Oscillator_Tl](./assets/osc_1.png)
-
-![Oscillator_Tt](./assets/osc_2.png)
-
-![Oscillator_Th](./assets/osc_3.png)
-
-The plot of oscillation frequency vs. temperature at typical process and voltage is below. The scaled curve is the expected curve scaled (calibrated) to the measurement at 25C. The temperature error predicted by this curve is in the second plot.
 
 ![Count typical](./sim/LELO_GR04/results/output_tran/tran_SchGtKttTtVt_count.png)
-
-Plots of other corners can be found in [the same folder](./sim/LELO_GR04/results/output_tran). The majority of them deviate from the expected curve, but the calbiration helps address this. Likely sources of errors are the non-zero delay of the comparator, and the transient startup of the bandgap. 
 
 ## Digital counter
 
 ### Theory
 
-The digital counter is simple and implemented as the state machine shown below. The reset is asynchronous and active low. When a `start` signal is received, the analog part is enabled via `pwrupOsc` for one 32kHz cycle. In this time, `osc_counter[8:0]` is incremented using the `OSC_TEMP_1V8` signal from analog. 9 bits are used here to accommodate a maximum oscillation frequency of ~16MHz. After the 32kHz finishes, the 8 MSBs are sent to output (`count_value[7:0]`).
+The digital counter is simple and implemented as the state machine shown below.
+The reset is asynchronous and active low. When a `start` signal is received, the
+analog part is enabled via `pwrupOsc` for one 32kHz cycle. In this time,
+`osc_counter[8:0]` is incremented using the `OSC_TEMP_1V8` signal from analog. 9
+bits are used here to accommodate a maximum oscillation frequency of ~16MHz.
+After the 32kHz finishes, the 8 MSBs are sent to output (`count_value[7:0]`).
+
 
 ![FSM](./assets/state_machine.png)
 
@@ -228,60 +195,11 @@ From simulations, the actual frequency of the oscillator can reach up to 8MHz du
 
 ### Testbench
 
-To test the digital, a 10MHz clock (`osc_clk`) is generated parallel to the 32kHz clock (`clk`). The counter should record ~312 cycles, which is what we see on the `osc_measure[8:0]` signal (`0x138` - `0x139`). It's binary representation is `1_0011_1000`, and the 8 MSBs are `1001_1100` (`0x9C`). This is the output at `count_value[7:0]`. A reset is done mid-simulation to show its functionality.
-
-![Testbench](./assets/testbench.png)
-
-## Layout
-
-### Analog
-
-The circuit is analog-on-top, so the analog components are placed before the digital block is set in place. The two main components are shown below:
-
-- *Bandgap*: The diode-connected PNP BJTs are on the left, with $D_1$ in the middle and $D_2$ around (8 BJTs). This is to cancel out first-order gradient effects on the bandgap operation. On the right, we have the op-amp with tail resistor, and the middle components are the rest of the bandgap. The compensation capacitors can also be seen. Some dummy transistors are added at top and bottom of the bandgap current mirror. 
-
-![Bandgap layout](./assets/lay_bg.png)
-
-- *Oscillator*: The two comparators are to the left and right of the layout. The middle part is the chain of 6 inverters, as well as the capacitor reset transistors. The large 4x4 capacitor array is the oscillator capacitor, while the 2 capacitors towards the right are the voltage divider. 
-
-![Bandgap layout](./assets/lay_osc.png)
-
-Components on the same layout row share the 2um local-interconnect power rails. The routing metals are a bit thick (1um) to match the S/D metals of the unit transistors. Antenna effect may be a problem with the long routing, so they may change in the future.
-
-### Digital
-
-The digital layout is generated by the Librelane classic flow, using the default Google Colab notebook. The resulting notebook, as well as other generated files, is stored in [./rtl](./rtl).
-The pin list and other configurations are set up near the beginning of the notebook.
-
-The resulting layout is shown below. The `count_value[7:0]` output pins are placed at the top to go to TinyTapeout's bidirectional outputs, while other signals are routed to the side to interface with analog.
-
-![Digital layout](./assets/lay_dig.png)
-
-### TinyTapeout block
-
-The combined analog + digital block is shown below. The double power rings are redundant and can change. Currently, the `pwrupOsc` signal is generated by the digital block and routed to output, but an OR gate can be added to also power on the analog block from the outside. A tie-high (on top right) is used to pull up `uio_oe[7:0]` (output enable) pins.
-
-![TT layout](./assets/lay_tt.png)
-
-# What
-
-
-| What            |        Cell/Name |
-| :----           |  :----:       |
-| Schematic       | design/LELO_GR04_SKY130A/LELO_GR04.sch |
-| Layout          | design/LELO_GR04_SKY130A/LELO_GR04.mag |
-
-
-
-# Signal interface
-
-
-| Signal       | Direction | Domain  | Description                               |
-| :---         | :---:     | :---:   | :---                                      |
-| VDD_1V8      | Input     | VDD_1V8 | Main supply                               |
-| OSC_TEMP_1V8 | Output    | VDD_1V8 | Temperature dependent oscillation frequency|
-| PWRUP_1V8    | Input     | VDD_1V8 | Power up the circuit
-| VSS          | Input     | Ground  |                                           |
+To test the digital, a 10MHz clock (`osc_clk`) is generated parallel to the
+32kHz clock (`clk`). The counter should record ~312 cycles, which is what we see
+on the `osc_measure[8:0]` signal (`0x138` - `0x139`). It's binary representation
+is `1_0011_1000`, and the 8 MSBs are `1001_1100` (`0x9C`). This is the output at
+`count_value[7:0]`. A reset is done mid-simulation to show its functionality.
 
 
 # Key parameters
